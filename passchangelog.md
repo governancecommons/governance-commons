@@ -548,4 +548,63 @@ auto-discovered.
 
 ---
 
+## GC-PASS-0026.00 — 2026-11-18
+
+**pass_id**: GC-PASS-0026.00
+**change_type**: governance
+**authority_level**: AL:2
+**status**: ACCEPTED
+**affected_surfaces**: DEV-ACCORD.00; GC-AUDIT profiles; DEV-DOCS adopters; CRA
+
+**what**: Adopted CRA's reusable direction-review pilot into Governance Commons
+as `gc.profile.direction-review` and amended DEV-ACCORD.00 so active P0/P1 work
+records owner, next action, acceptance evidence, closure stage, and exact source
+identity when revision-dependent. Audit outcome, maturity, and release decision
+are explicitly separate. Review artifacts cannot remain competing active plans.
+
+**why**: CRA had stronger operational acceptance language than the shared
+DEV-DOCS templates but implemented it in a local `GAP-CLOSURE-PLAN.md`. Keeping
+both would split authority. The shared rules are therefore promoted into GC and
+CRA is migrated to consume them through its canonical DEV-DOCS.
+
+**new_constraints**: DEV-ACCORD-CI-50 through CI-52. No fifth DEV-DOCS type and
+no new REVIEW-GRAMMAR verb are introduced.
+
+---
+
+## GC-PASS-0027.00 — 2026-11-30
+
+**pass_id**: GC-PASS-0027.00
+**change_type**: fix
+**authority_level**: AL:3
+**status**: ACCEPTED
+**affected_surfaces**: `passes/dev-accord/DEV-ACCORD.03.md` (Ecosystem overview table)
+
+**problem**: DEV-ACCORD.03's Ecosystem overview table listed ONS as one of the
+"Portable GC standards" alongside CANON, DEV-ACCORD, Agent Dossier, and Agent
+Matrix under the `governance-commons/` row.
+
+**why_problem**: ONS was migrated to the independent repository `jj-ervin/ons`
+on 2026-11-30 (owner-authorized ONS-001 migration, `jj-ervin/ons#1`, a clean
+fast-forward preserving all history, authorship, and tags). Governance Commons
+is now a downstream adopter of ONS, not its canonical home. The table's prior
+wording asserted ownership that no longer matched reality.
+
+**fix_approach**: Remove ONS from the `governance-commons/` row's standards
+list and add a one-line note identifying its new independent location and GC's
+adopter relationship. No other row, no other listed standard, and no broader
+GC/DCP doctrine about standards ownership was changed.
+
+**what_was_done**: Portfolio owner directed this correction. Updated the
+Ecosystem overview table row and added a second `Amended by:` header line
+citing this entry. `governance-commons/ons` (the local nested checkout) is
+retired separately under the same authorization; the GitHub repository
+`governancecommons/ons` is not deleted.
+
+**prevention**: A future cross-repo ownership move should update DEV-ACCORD.03's
+Ecosystem overview table in the same PASS as the move, not leave it to a
+follow-up correction.
+
+---
+
 <!-- New entries go above this line, newest first -->

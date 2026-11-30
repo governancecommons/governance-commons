@@ -9,6 +9,7 @@
 **Depends on:** GC:2008 (DEV-ACCORD.00), GC:2010 (DEV-ACCORD.02)
 **Partially superseded by:** GC:2016 (DEV-ACCORD.08) — planning doc visibility table and private doc rule replaced
 **Amended by:** GC-PASS-0022.00 (2026-08-19) — added Capability Contract package to reading order and router
+**Amended by:** GC-PASS-0027.00 (2026-11-30) — corrected Ecosystem overview: ONS is independently maintained, not a GC-owned standard
 
 ---
 
@@ -149,7 +150,7 @@ Each subdirectory is an independent project with its own planning docs. See
 
 | Folder | What it is |
 | --- | --- |
-| `governance-commons/` | Portable GC standards — CANON, ONS, DEV-ACCORD, Agent Dossier, Agent Matrix |
+| `governance-commons/` | Portable GC standards — CANON, DEV-ACCORD, Agent Dossier, Agent Matrix. ONS is independently maintained at `jj-ervin/ons`; GC adopts it downstream (migrated 2026-11-30; this repo's nested copy not yet retired) |
 | `dxp-org/` | DevXToolkit — developer experience tools portfolio |
 | `eco/`, `eco-edge/`, `eos/` | Eco ecosystem — AI governance platform |
 | `arche/`, `cockpit/`, `elan/` | Other active projects |
