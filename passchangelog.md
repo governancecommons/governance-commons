@@ -607,4 +607,46 @@ follow-up correction.
 
 ---
 
+## GC-PASS-0028.00 — 2026-11-30
+
+**pass_id**: GC-PASS-0028.00
+**change_type**: fix
+**authority_level**: AL:3
+**status**: ACCEPTED
+**affected_surfaces**: `passchangelog.md` (GC-PASS-0026.00 entry status only)
+
+**problem**: The commit that recorded GC-PASS-0027.00 staged `passchangelog.md`
+as a whole file, which also published the already-drafted GC-PASS-0026.00 entry
+above it. GC-PASS-0026.00 declares `status: ACCEPTED` and describes amending
+`passes/dev-accord/DEV-ACCORD.00.md` and adding `profiles/direction-review/`.
+
+**why_problem**: Neither of those changes was actually committed. As of this
+entry, `DEV-ACCORD.00.md` on `main` contains none of the described amendment,
+and `profiles/direction-review/` does not exist on `main`. The originating PLAY
+(`gc-play-2026-11-18-cra-shared-adoption-001`) explicitly records
+`"commit_ref": "uncommitted preserved working trees"` and states no publish,
+merge, commit, or release action was authorized for it. Publishing its
+changelog entry while the underlying files remain uncommitted leaves the
+changelog asserting a change that does not exist in the repository.
+
+**fix_approach**: Record that GC-PASS-0026.00 is not yet in effect, without
+altering, retracting, or renumbering the GC-PASS-0026.00 entry itself, and
+without touching the uncommitted Codex working-tree changes it describes. The
+historical record and the GC-PASS-0027.00 entry are both left exactly as
+written.
+
+**what_was_done**: This entry marks GC-PASS-0026.00's `status: ACCEPTED` as
+not yet in effect pending the owner's separate decision to commit and publish
+`passes/dev-accord/DEV-ACCORD.00.md`, `DEV-PLAN.md`, `PLAY.jsonl`, and
+`profiles/direction-review/` together, as the originating PLAY describes. No
+file belonging to that pending work was committed, discarded, or amended by
+this entry.
+
+**prevention**: When appending to an append-only log that may already carry
+an uncommitted draft entry above the insertion point, stage only the new
+entry's byte range, or verify the full file's content against the last known
+committed state before staging, rather than adding the whole file.
+
+---
+
 <!-- New entries go above this line, newest first -->
