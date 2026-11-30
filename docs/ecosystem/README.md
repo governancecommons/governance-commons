@@ -88,6 +88,8 @@ Relevant GC material includes:
 - Agent Team Protocol;
 - Agent Project Orchestrator;
 - Governance Record;
+
+ONS is independently maintained at [`jj-ervin/ons`](https://github.com/jj-ervin/ons), where v1.3.0 history and tags have been preserved. GC adopts the specification; its historical v1.2.0 release manifest pins ONS v1.3.0 at `governancecommons/ons` and remains a historical record. GC's SDK validators and cluster registry are downstream integrations. The SDK source currently claims ONS v1.4.0, which needs reconciliation against the canonical v1.3.0 specification before compatibility is asserted. CRA may assess conformance evidence, and PCR records the project and capabilities. A skill or plugin distribution is planned, not currently supplied by this repository.
 - ConformanceReport;
 - Governed Event;
 - time.loc;

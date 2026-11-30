@@ -59,20 +59,20 @@ projects:
       notes: "Phase 5 P0 done (GC-1-B-01 escalation, GC-1-B-02 SLA/SLO tests, GC-1-B-04 pyproject); remaining: GC-1-B-03 SKU routing tests, GC-1-B-05 compliance export, GC-1-B-06 MCP audit"
 
   - name: ons
-    path: ons
-    github: governancecommons/ons
+    path: ../ons
+    github: jj-ervin/ons
     group: specs
-    description: "Ontic Namespace Structure — naming grammar, namespace identity, collision rules, and validation rule IDs"
+    description: "Independent Ontic Namespace Structure project adopted by Governance Commons — naming grammar, namespace identity, collision rules, and validation rule IDs"
     status: stable
     version: "1.3.0"
     branch: main
     compat: {}
     planning:
-      devpath: ons/DEV-PATH.md
-      devplan: ons/DEV-PLAN.md
-      tracks: ons/DEV-TRACKS.md
-      passchangelog: ons/passchangelog.md
-      changelog: ons/CHANGELOG.md
+      devpath: ../ons/DEV-PATH.md
+      devplan: ../ons/DEV-PLAN.md
+      tracks: ../ons/DEV-TRACKS.md
+      passchangelog: ../ons/passchangelog.md
+      changelog: ../ons/CHANGELOG.md
     pass_status:
       p0_gaps: 0
       notes: "v1.3.0 shipped — GC-1-C-01/02/04 complete; GC-1-C-03 cluster reg protocol queued"
