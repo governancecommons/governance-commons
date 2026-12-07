@@ -8,6 +8,8 @@ Focused source review: [NIST and AAIF positioning, 2026-11-05](nist-aaif-positio
 
 Semantic seam test: [NIST agent identity × GC zero-trust, 2026-11-05](nist-agent-identity-zero-trust-seam-2026-11-05.md).
 
+Source review: [organizational decision and institutional research, 2026-12-07](organizational-decision-research-2026-12-07.md).
+
 ## Purpose
 
 Governance Commons is intended to function as a **commons**, not as an authority over the ecosystem.
