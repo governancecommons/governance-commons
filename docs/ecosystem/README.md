@@ -14,7 +14,9 @@ Source review: [organizational decision and institutional research, 2026-12-07](
 
 Use the [template](research-register-template.json) and [structural validator](validate_research_register.py) for research that may affect GC requirements. Keep populated registers private by default. A source record captures its citation, claim, limitations, competing interpretations, applicability, four-pillar and functional-domain links, candidate requirement IDs, status, decision, and revision history. Each candidate links back to registered sources.
 
-Acceptance requires a maintainer decision. Integration requires an exact implementation reference. Validation requires assurance evidence. Run `python docs/ecosystem/validate_research_register.py PATH/TO/REGISTER.json`. A passing result checks structure and traceability only; it does not establish scholarly quality, acceptance, implementation correctness, or publication authority.
+Acceptance, rejection and deferral require a maintainer decision with authority, date, outcome and a commit-pinned evidence reference. Integration requires an exact implementation reference. Validation requires assurance evidence at an exact revision. Run `python docs/ecosystem/validate_research_register.py PATH/TO/REGISTER.json`. A passing result checks structure and traceability only; it does not establish scholarly quality, acceptance, implementation correctness, or publication authority.
+
+For external scholarship or standards, `external_registries` identifies the owning repository, full commit revision, record path and stable record IDs. `applicability_records` keeps GC's project-specific judgment separate from those shared records and links to local source and candidate IDs. The validator checks internal references and pin format. To verify declared IDs in the exact external commits, supply every owning checkout using `--external research=PATH --external standards=PATH` as applicable. [Regression checks](tests/test_research_register.py) exercise missing IDs, malformed values, decisions and trace links.
 
 ## Purpose
 

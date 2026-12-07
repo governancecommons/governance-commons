@@ -5,6 +5,8 @@ root: "c:/dev/governance-commons"
 # Status values: active | stable | wip | scaffold | planned | archive
 # Group values: specs | runtime | sdk | sites
 # Relationship keys: site_for | sdk_for | implements | depends_on
+# ONS is an independent repository at governancecommons/ons. It is an external
+# compatibility target, not a GC-owned child checkout or local planning owner.
 
 # ── DESIGN DECISION DDR-1 ────────────────────────────────────────────────────
 # compat: fields declare minimum required peer spec versions.
@@ -57,25 +59,6 @@ projects:
     pass_status:
       p0_gaps: 0
       notes: "Phase 5 P0 done (GC-1-B-01 escalation, GC-1-B-02 SLA/SLO tests, GC-1-B-04 pyproject); remaining: GC-1-B-03 SKU routing tests, GC-1-B-05 compliance export, GC-1-B-06 MCP audit"
-
-  - name: ons
-    path: ons
-    github: governancecommons/ons
-    group: specs
-    description: "Ontic Namespace Structure — naming grammar, namespace identity, collision rules, and validation rule IDs"
-    status: stable
-    version: "1.3.0"
-    branch: main
-    compat: {}
-    planning:
-      devpath: ons/DEV-PATH.md
-      devplan: ons/DEV-PLAN.md
-      tracks: ons/DEV-TRACKS.md
-      passchangelog: ons/passchangelog.md
-      changelog: ons/CHANGELOG.md
-    pass_status:
-      p0_gaps: 0
-      notes: "v1.3.0 shipped — GC-1-C-01/02/04 complete; GC-1-C-03 cluster reg protocol queued"
 
   - name: agent-project-orchestrator
     path: agent-project-orchestrator
