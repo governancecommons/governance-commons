@@ -18,6 +18,18 @@ Acceptance, rejection and deferral require a maintainer decision with authority,
 
 For external scholarship or standards, `external_registries` identifies the owning repository, full commit revision, record path and stable record IDs. `applicability_records` keeps GC's project-specific judgment separate from those shared records and links to local source and candidate IDs. The validator checks internal references and pin format. To verify declared IDs in the exact external commits, supply every owning checkout using `--external research=PATH --external standards=PATH` as applicable. [Regression checks](tests/test_research_register.py) exercise missing IDs, malformed values, decisions and trace links.
 
+## Strategic governance framework
+
+GC's four organizing pillars are **Human Dignity**, **Interoperability**, **Shared Trust Principles**, and **Responsible Governance**. Authority, responsibility and accountability (ARA) are peer principles within Responsible Governance and inform the other pillars. This orientation supports GC's role as a research and standards institution with software implementations; it does not make a tool or registry entry a source of governance authority.
+
+The framework uses Ostrom's institutional levels and polycentric governance to examine bounded decision centers, rules in use and avenues for challenge. Simon's organizational decision research adds attention to decision premises, human limits, available information and review effort. These are analytical foundations for assessing GC requirements, not automatic adoption of every rule from their original domains. The [source review](organizational-decision-research-2026-12-07.md) records the transfer limits.
+
+GC distinguishes normative obligations, operational decisions and assurance evidence. Its Common Governance Vocabulary work separates definitions, controlled terms, taxonomies, formal relationships and institutional-rule analysis. Research and external standards retain their own source and version identities; GC records project-specific applicability before any adoption decision. A traceable claim connects a pillar and requirement to its authority decision, owning artifact revision and observed evidence. A source citation, a working implementation, a self-assessment and independent conformance are different claims.
+
+An institutional architecture and maturity model can guide future stewardship, standards work, research, participation, appeals and assurance. Describing a target body or maturity stage does not establish that body, delegate authority or verify the stage. Existing GC specifications and independently governed projects keep their own owners and versioned interfaces.
+
+This is a non-normative public summary of the completed local strategic framework. Exact historical wording for some earlier requirements was unavailable; new candidate wording is identified separately and is not presented as recovered text. A GC specification changes only through its existing authority and adoption process.
+
 ## Purpose
 
 Governance Commons is intended to function as a **commons**, not as an authority over the ecosystem.
