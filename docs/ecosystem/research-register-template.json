@@ -1,0 +1,10 @@
+{
+  "schema_version": "gc-ecosystem-research.v1",
+  "visibility": "private-draft",
+  "as_of": "YYYY-MM-DD",
+  "baseline": "repository@immutable-revision",
+  "authority_note": "Research does not imply adoption or publication authority.",
+  "workstreams": [],
+  "records": [],
+  "candidates": []
+}

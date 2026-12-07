@@ -10,6 +10,12 @@ Semantic seam test: [NIST agent identity × GC zero-trust, 2026-11-05](nist-agen
 
 Source review: [organizational decision and institutional research, 2026-12-07](organizational-decision-research-2026-12-07.md).
 
+## Research register
+
+Use the [template](research-register-template.json) and [structural validator](validate_research_register.py) for research that may affect GC requirements. Keep populated registers private by default. A source record captures its citation, claim, limitations, competing interpretations, applicability, four-pillar and functional-domain links, candidate requirement IDs, status, decision, and revision history. Each candidate links back to registered sources.
+
+Acceptance requires a maintainer decision. Integration requires an exact implementation reference. Validation requires assurance evidence. Run `python docs/ecosystem/validate_research_register.py PATH/TO/REGISTER.json`. A passing result checks structure and traceability only; it does not establish scholarly quality, acceptance, implementation correctness, or publication authority.
+
 ## Purpose
 
 Governance Commons is intended to function as a **commons**, not as an authority over the ecosystem.
