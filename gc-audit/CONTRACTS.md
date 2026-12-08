@@ -3,6 +3,10 @@
 Status: active
 Authority: DEV-ACCORD.05 and DEV-ACCORD.06
 
+The 2026-12-08 DEV-ACCORD.00 amendment makes PLAY optional for new work. The
+contracts below still apply when an existing or voluntarily created PLAY record
+is validated; they do not require a PLAY declaration for ordinary development.
+
 GC-AUDIT contracts are the machine-readable boundary for Cockpit, Marlin, DCP,
 and agents. Callers discover active contracts through
 `gc-audit/GC-AUDIT-REGISTRY.yaml`.
@@ -22,19 +26,14 @@ Current active implementation:
 Other validators may continue to emit human output until they explicitly declare
 `supportsJson: true` in the registry.
 
-For PLAY closeout, `summary.latest_play`, `summary.next_recommended_step`, and
-`telemetry[]` are required output fields. Agents must surface those values in the
-final response after every PLAY. DEV-ACCORD.06 declares this as universal GC
-behavior for every GC-conformant agent, environment, platform, adapter, and
-runtime.
+For an optional PLAY closeout, `summary.latest_play`,
+`summary.next_recommended_step`, and `telemetry[]` are required structured
+output fields. They are not required in ordinary task responses.
 
 `summary.next_recommended_step` must be classified as `Compound PASS`,
 `Single PASS`, `DRIVE`, `RUN`, `BUNT`, or `Blocked` (DEV-ACCORD-CI-37, added by
-the DEV-ACCORD.06 amendment declaring DEV-ACCORD.11). When a human request
-implies multiple coherent lanes of work, callers should expect agents to
-propose a compound PASS and present a compound PASS brief before any file edit
-— see `gc-audit/PLAY-OBLIGATIONS.md` for the summary and DEV-ACCORD.06 for the
-authoritative rule.
+the DEV-ACCORD.06 amendment declaring DEV-ACCORD.11). This classification
+describes historical and optional PLAY output, not a precondition for new work.
 
 ## PLAY Records
 

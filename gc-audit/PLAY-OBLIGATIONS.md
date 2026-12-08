@@ -3,6 +3,11 @@
 Status: active
 Authority: DEV-ACCORD.05 and DEV-ACCORD.06
 
+Prospective applicability (2026-12-08): DEV-ACCORD.00 retires mandatory PLAY
+declarations and PASS/RUN classifications for new work. These obligations
+describe historical or voluntarily created PLAY records only. Ordinary work
+does not require a PLAY, compound PASS brief, or PLAY closeout.
+
 This document defines which GC-AUDIT events must or should follow each PLAY.
 "Must" means non-conformance if skipped. "Should" means expected unless explicitly justified.
 
