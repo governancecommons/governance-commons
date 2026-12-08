@@ -20,7 +20,7 @@ For external scholarship or standards, `external_registries` identifies the owni
 
 ## Strategic governance framework
 
-GC's four organizing pillars are **Human Dignity**, **Interoperability**, **Shared Trust Principles**, and **Responsible Governance**. Authority, responsibility and accountability (ARA) are peer principles within Responsible Governance and inform the other pillars. This orientation supports GC's role as a research and standards institution with software implementations; it does not make a tool or registry entry a source of governance authority.
+GC's four organizing pillars are **Human Dignity**, **Interoperability**, **Shared Trust Principles**, and **Responsible Governance**. Authority, responsibility and accountability (ARA) are peer principles within Responsible Governance and inform the other pillars. This orientation guides GC as a meeting place for research, discussion, comparison, and suggestions. Protocols, practices, standards, and software discussed here keep their independent identities and authority; a tool or registry entry is not a source of governance authority.
 
 The framework uses Ostrom's institutional levels and polycentric governance to examine bounded decision centers, rules in use and avenues for challenge. Simon's organizational decision research adds attention to decision premises, human limits, available information and review effort. These are analytical foundations for assessing GC requirements, not automatic adoption of every rule from their original domains. The [source review](organizational-decision-research-2026-12-07.md) records the transfer limits.
 

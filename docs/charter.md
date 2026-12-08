@@ -93,3 +93,30 @@ require the competent authority and a reviewable record, but no numbered PASS
 entry solely to authorize or close the work. Existing PASS entries retain their
 historical meaning. This change does not alter the AL:3 founder sign-off rule
 or release and conformance evidence requirements.
+
+---
+
+## GC-CHARTER-007 — Initiative and independent work
+
+**Founder direction, 2026-12-08.** Governance Commons is the initiative and
+meeting place for research, discussion, public explanation, suggestions, and
+community participation around its governance pillars. Its name and brand
+identify that initiative and its website, not a software suite, standards
+family, coding method, or repository-governance system.
+
+Protocols, practices, specifications, and software discussed here stand on
+their own names, owners, versions, repositories, and evidence. Governance
+Commons may convene work, compare sources, recommend improvements, and link to
+independent artifacts. Association with the initiative does not make an
+artifact a Governance Commons standard or software product, confer adoption or
+conformance, or transfer its authority.
+
+This entry prospectively supersedes GC-CHARTER-003's GC-domain and package-name
+requirements for independently owned artifacts, GC-CHARTER-004's active GC
+specification-family and umbrella-release framing, and GC-CHARTER-005's
+description of a GC standards family. Existing release pins, published schema
+`$id` values and URLs, package identities, repository locations, licenses, and
+historical records remain valid evidence at their original versions. Their
+replacement or transfer requires an explicit, versioned compatibility and
+publication decision by each owning project. This entry itself performs no
+rename, transfer, release, or change to a published contract.
