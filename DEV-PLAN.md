@@ -449,7 +449,7 @@ The operating model gaps Codex flagged as the real missing pieces. These govern 
 Commons works as a standards ecosystem, not just a collection of specs.
 
 **Maintainer.** Jess Ervin (jj-ervin) is the founding maintainer. AL:2 decisions (compatibility
-constraints, release milestones, design decisions) require a GC-PASS entry. AL:3 decisions
+constraints, release milestones, design decisions) require a recorded maintainer decision and reviewable evidence; a new GC-PASS entry is not required. AL:3 decisions
 (charter changes, licensing model, inviolable invariants) require founder sign-off.
 
 **How standards change.** Changes within a spec's own scope follow that spec's devpath at AL:1 —

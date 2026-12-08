@@ -326,3 +326,46 @@ next_after_that: DEV-ACCORD.01 — GEE event profile for planning doc events
   GEE event types: phase_complete | milestone_hit | pass_entry | doc_created | doc_updated
 next_tooling: integrate validate-planning.ps1 into CI/pre-commit hook at portfolio level
 future: rename all TRACKS.md files to DEV-TRACKS.md across the portfolio (separate task)
+
+---
+
+## Amendment — 2026-12-08 — PASS/RUN retired as mandatory development methodology
+
+### Direction
+
+Effective 2026-12-08, PASS/RUN classifications, PLAY declarations, and their
+administrative gates are retired as a **mandatory** development methodology
+across the portfolio. This supersedes the requirement prospectively only: it
+does not reopen, reinterpret, or change the historical meaning of any PASS
+record, closure decision, or assurance result recorded before this date.
+
+Repositories or workstreams that have explicitly adopted a GC profile continue
+following that profile's own rules until they choose otherwise. GC-STR-001,
+the GC-SEP-002–007 closures, and all existing strategic-direction and research
+work are unaffected and continue to stand on their own evidence and closure
+rules, unchanged by this amendment.
+
+### Replacement
+
+Ordinary development work is governed by established software engineering
+practice instead: persistent agent instructions (CLAUDE.md/AGENTS.md),
+explicit invariants and contracts, agent-managed task decomposition, stated
+acceptance criteria, automated testing and CI, and delegated execution with
+human intervention by exception rather than by default.
+
+DEV-ACCORD.00 remains the governing standard for planning-doc shape (DEV-PATH,
+DEV-PLAN, DEV-TRACKS, DEV-RELEASE). What
+changes is only the requirement that every task register and close through a
+numbered PASS to be legitimate.
+
+### Not affected
+
+- Invariants (e.g. `ACES.01`) remain in force as constraints, not process.
+- Existing PASS files, PASS-INDEX, and passchangelog entries are preserved as
+  historical record and are not to be altered to fit this amendment.
+- GC-AUDIT review profiles remain available as optional review methods,
+  not mandatory gates.
+- The repository's `gc-audit/tools/validate-recent-work.ps1` previously
+  reported open PASS gates and checked PLAY preflight metadata. Those
+  prospective gates are removed by this change. Historical PLAY records and
+  their optional validator remain available for inspection.

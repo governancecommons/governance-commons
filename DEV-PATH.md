@@ -841,3 +841,13 @@ This is first-party owner approval of the Governance Commons standard surface.
 It is not an independent assessment, legal determination, or external
 certification. Those claims remain prohibited without their own evidence and
 authorized process.
+
+## 2026-12-08 — Prospective PASS/RUN retirement
+
+The dated DEV-ACCORD.00 amendment supersedes mandatory PASS/RUN and PLAY
+bookkeeping for new work. Existing PASS records, authority decisions and
+release evidence retain their original meaning. AL:2 and AL:3 decisions still
+need the competent human authority and reviewable record, but no new GC-PASS
+entry is required solely to make a change legitimate. The earlier authority
+table and agent boundary bullets describe the historical process; read them
+with this prospective amendment.

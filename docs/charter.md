@@ -82,5 +82,14 @@ adopted independently without pulling in the full ecosystem.
 | Level | Who | Scope | Change mechanism |
 | --- | --- | --- | --- |
 | AL:3 | Founding maintainer only | Charter invariants (this file) | New GC-CHARTER-NNN entry |
-| AL:2 | GC project maintainer | Ecosystem plan, compatibility constraints, release milestones | GC-PASS entry in passchangelog.md |
-| AL:1 | Spec owner | Per-repo devpath, architecture, release cadence | Repo-level PASS entry in spec's passchangelog.md |
+| AL:2 | GC project maintainer | Ecosystem plan, compatibility constraints, release milestones | Recorded maintainer decision and reviewable evidence |
+| AL:1 | Spec owner | Per-repo devpath, architecture, release cadence | Reviewable change record in the owning repository |
+
+## GC-CHARTER-006 — Prospective change recording
+
+The founding maintainer authorized retirement of PASS/RUN as a mandatory
+development methodology effective 2026-12-08. New AL:1 and AL:2 decisions
+require the competent authority and a reviewable record, but no numbered PASS
+entry solely to authorize or close the work. Existing PASS entries retain their
+historical meaning. This change does not alter the AL:3 founder sign-off rule
+or release and conformance evidence requirements.

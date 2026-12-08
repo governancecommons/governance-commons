@@ -8,7 +8,7 @@
     Level 1 - Quick health: run all validators, report pass/fail.
     Level 2 - Recent-work review: adds dirty repos, commit log, changed files.
     Level 3 - Adversarial audit: adds TODO/TBD scan, planning doc staleness.
-    Level 4 - Release readiness: adds PASS gate and DEV-RELEASE pending checks.
+    Level 4 - Release readiness: adds DEV-RELEASE pending checks.
 
 .PARAMETER Hours
     How far back to look for recent work (default 24).
@@ -82,23 +82,6 @@ function Get-GitRoots {
         if (Test-Path (Join-Path $_.FullName ".git")) { $roots += $_.FullName }
     }
     return @($roots | Select-Object -Unique)
-}
-
-function Get-PassStatus([string]$FilePath) {
-    # Reads only the authoritative PASS metadata field - a line-anchored
-    # **Status:** (DEV-ACCORD style) or NP-METADATA "- Status:" (CANON
-    # style) declaration - never prose that merely contains the word
-    # "status" elsewhere in the body. Real example: CANON.02.md's own
-    # header says "Status: ACCEPTED", but its body also discusses registry
-    # *entry* statuses in passing ("a binding entry (status: draft,
-    # accepted, sealed, or reserved)") - a whole-file substring match
-    # cannot tell those apart; a line-anchored field read can.
-    $lines = Get-Content -LiteralPath $FilePath -ErrorAction SilentlyContinue
-    foreach ($line in $lines) {
-        if ($line -match '^\*\*Status:\*\*\s*(.+?)\s*$') { return $Matches[1].Trim() }
-        if ($line -match '^-\s*Status:\s*(.+?)\s*$') { return $Matches[1].Trim() }
-    }
-    return $null
 }
 
 function Get-ActiveReleaseVersion([string[]]$Lines) {
@@ -191,7 +174,6 @@ $validators = @(
     [PSCustomObject]@{ Name="git split authorization";         Script="validate-git-split.ps1";      PortfolioOnly=$false }
     [PSCustomObject]@{ Name="CI invariant uniqueness";         Script="validate-ci-invariants.ps1";  PortfolioOnly=$false }
     [PSCustomObject]@{ Name="script format providers";          Script="validate-format.ps1";         PortfolioOnly=$false }
-    [PSCustomObject]@{ Name="DEV-PLAYBOOK records";             Script="validate-playbook.ps1";       PortfolioOnly=$false; RequiresFile="PLAY.jsonl"; ShowOutputOnPass=$true }
 )
 
 foreach ($v in $validators) {
@@ -342,81 +324,6 @@ if ($Level -ge 3) {
         Write-Pass "DEV-PLAN.md files are current relative to recent commits"
     }
 
-    # 3c. PLAY.jsonl preflight coverage
-    $playFiles = Get-ChildItem $root -Recurse -Filter "PLAY.jsonl" -ErrorAction SilentlyContinue |
-        Where-Object { $_.FullName -notmatch $excludeRegex }
-
-    if ($playFiles.Count -eq 0) {
-        Write-Warn "no PLAY.jsonl found under $root - PLAY preflight coverage unknown"
-    } else {
-        $playTotal   = 0
-        $playFail    = 0
-        $playWarn    = 0
-        $playPass    = 0
-
-        foreach ($pf in $playFiles) {
-            $lines = Get-Content $pf.FullName -ErrorAction SilentlyContinue
-            foreach ($line in $lines) {
-                $line = $line.Trim()
-                if (-not $line) { continue }
-                try {
-                    $play = $line | ConvertFrom-Json -ErrorAction Stop
-                } catch {
-                    Write-Warn "PLAY.jsonl parse error in $($pf.FullName): $line"
-                    continue
-                }
-
-                # Filter to the Hours window. declared_at may already be a [datetime] with
-                # Kind Utc or Local (ConvertFrom-Json auto-converts ISO 8601 strings on some
-                # PowerShell versions) or still a raw string. Normalize to UTC before comparing
-                # against $sinceUtc so a Z-suffixed timestamp is not silently treated as naive
-                # local time - see the validate-registry.ps1 timestamp fix for the same bug class.
-                if ($play.declared_at) {
-                    try {
-                        if ($play.declared_at -is [datetime]) {
-                            $playTime = if ($play.declared_at.Kind -eq [System.DateTimeKind]::Utc) { $play.declared_at } else { $play.declared_at.ToUniversalTime() }
-                        } else {
-                            $styles = [System.Globalization.DateTimeStyles]::AdjustToUniversal -bor [System.Globalization.DateTimeStyles]::AssumeUniversal
-                            $playTime = [datetime]::Parse([string]$play.declared_at, [System.Globalization.CultureInfo]::InvariantCulture, $styles)
-                        }
-                        if ($playTime -lt $sinceUtc) { continue }
-                    } catch { }
-                }
-
-                $playTotal++
-                $id        = if ($play.play_id) { $play.play_id } else { "unknown" }
-                $playLevel = if ($play.level)   { $play.level }   else { "?" }
-                $pre       = $play.preflight
-
-                if (-not $pre) {
-                    $playFail++
-                    Write-Fail "PLAY missing preflight field: $id ($playLevel)"
-                } elseif ($pre -eq "not-yet-enforced") {
-                    $playWarn++
-                    Write-Warn "PLAY predates preflight enforcement: $id ($playLevel)"
-                } elseif ($pre -eq "complete" -or $pre -eq "blocked") {
-                    $playPass++
-                    if (-not $Summary) { Write-Info "PLAY preflight $pre : $id ($playLevel)" }
-                } else {
-                    $playFail++
-                    Write-Fail "PLAY has unrecognised preflight value '$pre': $id ($playLevel)"
-                }
-
-                # DEV-DOCS deferred is a warning
-                if ($play.dev_docs_check -and $play.dev_docs_check.status -eq "deferred") {
-                    Write-Warn "PLAY has deferred DEV-DOCS check: $id - $($play.dev_docs_check.note)"
-                }
-            }
-        }
-
-        if ($playTotal -eq 0) {
-            Write-Info "PLAY.jsonl found but no plays in the last $Hours h"
-        } elseif ($playFail -eq 0) {
-            Write-Pass "PLAY preflight coverage: $playPass pass, $playWarn warn, 0 fail of $playTotal play(s)"
-        } else {
-            Write-Fail "PLAY preflight gaps: $playFail fail, $playWarn warn of $playTotal play(s)"
-        }
-    }
 }
 
 # LEVEL 4 - RELEASE READINESS
@@ -453,47 +360,6 @@ if ($Level -ge 4) {
         $exitFail = $true
     }
 
-    # 4b. Open PASS gates - reads each file's own authoritative Status
-    # field (Get-PassStatus above), never a whole-file substring match,
-    # which false-positives on prose that merely mentions the word inside
-    # an example (CANON.02's real Status is ACCEPTED; its body separately
-    # discusses registry *entry* statuses, unrelated to its own).
-    $passDir = Join-Path $root "passes"
-    if (-not (Test-Path $passDir)) {
-        $passDir = Join-Path $root "governance-commons\passes"
-    }
-    if (Test-Path $passDir) {
-        $openPasses    = @()
-        $unknownStatus = @()
-        Get-ChildItem $passDir -Recurse -Filter "*.md" -ErrorAction SilentlyContinue |
-            Where-Object { $_.FullName -notmatch $excludeRegex } |
-            ForEach-Object {
-                $status = Get-PassStatus $_.FullName
-                if ($null -eq $status) {
-                    $unknownStatus += $_
-                } elseif ($status -match "(?i)(open|draft|in.progress|pending)") {
-                    $openPasses += $_
-                }
-            }
-        if ($openPasses.Count -eq 0) {
-            Write-Pass "no open PASS gates"
-        } else {
-            Write-Warn "$($openPasses.Count) open PASS gate(s):"
-            $exitFail = $true
-            if (-not $Summary) {
-                foreach ($p in $openPasses) {
-                    Write-Find $p.FullName.Replace($root, "").TrimStart("\")
-                }
-            }
-        }
-        if ($unknownStatus.Count -gt 0 -and -not $Summary) {
-            foreach ($p in $unknownStatus) {
-                Write-Info "no recognized Status field: $($p.FullName.Replace($root, '').TrimStart('\'))"
-            }
-        }
-    } else {
-        Write-Info "passes directory not found; PASS gate check skipped"
-    }
 }
 
 # footer

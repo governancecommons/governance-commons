@@ -42,7 +42,7 @@ if (-not (Test-Path -LiteralPath $root)) {
     exit 1
 }
 
-$excludeRegex = '(?i)[\\/](\.git|node_modules|_archive|_tmp|dist|build|out|coverage|\.venv|\.pytest_cache)[\\/]'
+$excludeRegex = '(?i)[\\/](\.git|\.scratch|node_modules|_archive|_tmp|dist|build|out|coverage|\.venv|\.pytest_cache)[\\/]'
 $definitionRegex = '^\s*(?:\*\*)?DEV-ACCORD-CI-(?<id>\d+)(?!\s+(?:and|through)\b)(?:\*\*)?\s+\S'
 
 $findings = [System.Collections.Generic.List[object]]::new()

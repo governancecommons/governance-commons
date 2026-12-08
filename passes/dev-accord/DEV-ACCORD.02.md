@@ -1,5 +1,10 @@
 # DEV-ACCORD.02 — Execution Model: PASS, RUN, and Evidence Bundle
 
+**Prospective status (2026-12-08):** This execution model is historical and
+optional for new work. DEV-ACCORD.00's dated amendment retires mandatory
+PASS/RUN registration and closure. Existing records retain their original
+meaning; acceptance criteria, authority, tests, and evidence still apply.
+
 **PASS ID:** DEV-ACCORD.02
 **Canonical ID:** GC:2010
 **Cluster:** DEV-ACCORD

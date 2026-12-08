@@ -1,5 +1,11 @@
 # DEV-ACCORD.06 — Change Playbook
 
+**Prospective status (2026-12-08):** The BUNT/RUN/DRIVE/PASS classification,
+PLAY declaration and closeout process are optional for new work under the
+dated DEV-ACCORD.00 amendment. Existing PLAY records remain historical
+evidence. No new task needs a PLAY record or Change-Level trailer merely to
+be legitimate.
+
 **PASS ID:** DEV-ACCORD.06
 **Canonical ID:** GC:2014
 **Cluster:** DEV-ACCORD

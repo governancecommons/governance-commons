@@ -25,17 +25,19 @@ DEV-ACCORD.04.
 
 ## Reading order
 
-The full agent-trail for governed project work is:
+The current agent-trail for governed project work is:
 
 1. `PROTECTED.md` — files that cannot be touched without explicit instruction
 2. `DEV-CONTROL-PLANE.md` — portfolio boundary doctrine
 3. `docs/REVIEW-GRAMMAR.md` — command vocabulary: normalize, validate, verify, trace, adversarial audit, meta-audit, close-the-loop, de-stale
-4. `governance-commons/passes/dev-accord/DEV-ACCORD.02.md` — execution model: PASS, RUN, Evidence Bundle
-5. `governance-commons/passes/dev-accord/DEV-ACCORD.06.md` — Change Playbook: BUNT/RUN/DRIVE/PASS classes, DEV-DOCS obligations, commit trailers
-6. `governance-commons/passes/dev-accord/DEV-ACCORD.10.md` — Git split authorization: no new branch, PR chain, worktree, or fork without explicit human approval
-7. `projects.yaml` — project registry and canonical plan pointers
-8. `dev-docs/_root/contracts/README.md` — Capability Contract package: shared vocabulary for what a project provides/consumes/prohibits for another. Read before declaring, naming, or extending any cross-project capability, and before writing or editing any project's `DEV-CAPABILITIES.md`.
-9. The specific project's `DEV-PATH.md` and `DEV-PLAN.md`
+4. `governance-commons/passes/dev-accord/DEV-ACCORD.10.md` — Git split authorization
+5. `projects.yaml` — project registry and canonical plan pointers
+6. `dev-docs/_root/contracts/README.md` — Capability Contract package; read when declaring cross-project capabilities.
+7. The specific project's `DEV-PATH.md` and `DEV-PLAN.md`
+
+DEV-ACCORD.02 and DEV-ACCORD.06 remain historical references for existing
+records. Their PASS/RUN and PLAY methods are not required for new work under
+the 2026-12-08 DEV-ACCORD.00 amendment.
 
 **Read when coordinating with other agents:**
 `governance-commons/agent-matrix/agent-matrix.yaml` — agent roles, capabilities, routing, trust levels. Only needed when more than one agent is working on the same project in the same session.
@@ -48,17 +50,17 @@ escalates, read the additional authority before editing further.
 
 | Task shape | Read now | Defer unless needed |
 | --- | --- | --- |
-| Read-only answer, orientation, or file lookup | `PROTECTED.md`, `DEV-CONTROL-PLANE.md`, relevant `REVIEW-GRAMMAR` verb | Project `DEV-PATH.md` / `DEV-PLAN.md`, Change Playbook details |
-| BUNT: typo, formatting, comment-only, no state change | `PROTECTED.md`, `DEV-CONTROL-PLANE.md`, `DEV-ACCORD.06` BUNT obligations | Project planning docs, PASS/RUN evidence details |
-| RUN: bounded single-repo work | Full reading order through `projects.yaml`; project `DEV-PLAN.md` when the change affects project state | Agent Matrix, evidence-bundle details unless significant |
-| DRIVE or PASS-trigger work | Full reading order, relevant PASS authority, project `DEV-PATH.md` and `DEV-PLAN.md` | Nothing material; escalate before editing if authority is unclear |
-| Client/repo cleanup with no GC standard change | `PROTECTED.md`, `DEV-CONTROL-PLANE.md`, relevant local instructions, `DEV-ACCORD.06` level check | Full GC taxonomy unless the cleanup touches DEV-DOCS, release truth, or protected files |
+| Read-only answer, orientation, or file lookup | `PROTECTED.md`, `DEV-CONTROL-PLANE.md`, relevant `REVIEW-GRAMMAR` verb | Project `DEV-PATH.md` / `DEV-PLAN.md` |
+| Small local edit | `PROTECTED.md`, `DEV-CONTROL-PLANE.md`, and relevant project instructions | Historical PASS/RUN methods |
+| Bounded single-repo work | Current reading order through `projects.yaml`; project `DEV-PLAN.md` when the change affects project state | Agent Matrix unless relevant |
+| Cross-project or normative work | Current reading order, relevant authority, project `DEV-PATH.md` and `DEV-PLAN.md` | Nothing material; escalate if authority is unclear |
+| Client/repo cleanup with no GC standard change | `PROTECTED.md`, `DEV-CONTROL-PLANE.md`, relevant local instructions | Full GC taxonomy unless the cleanup touches DEV-DOCS, release truth, or protected files |
 | Multi-agent or cross-repo work | Full reading order plus `agent-matrix.yaml` | None |
-| Naming/declaring what a project provides, consumes, or prohibits for another project | `dev-docs/_root/contracts/README.md` (Capability Contract package) | Full reading order unless the change also touches PASS/governance authority |
+| Naming/declaring what a project provides, consumes, or prohibits for another project | `dev-docs/_root/contracts/README.md` (Capability Contract package) | Full reading order unless the change also touches governance authority |
 
-The router does not override `PROTECTED.md`, DEV-ACCORD.06 escalation rules, or
-DEV-ACCORD.10 git split authorization. A direct edit to a GC standard remains a
-PASS-trigger change.
+The router does not override `PROTECTED.md` or DEV-ACCORD.10 git split
+authorization. A direct edit to a GC standard still requires its competent
+authority and reviewable evidence; it no longer triggers a mandatory PASS.
 
 ---
 
@@ -79,8 +81,6 @@ Expanded to the full reading sequence:
 | Rules | `PROTECTED.md` | Files that cannot be touched; append-only constraints |
 | Doctrine | `DEV-CONTROL-PLANE.md` | Portfolio boundary doctrine: what belongs where |
 | Vocabulary | `docs/REVIEW-GRAMMAR.md` | Working command language for the session |
-| Execution model | `DEV-ACCORD.02.md` | PASS, RUN, and Evidence Bundle definitions |
-| Change Playbook | `DEV-ACCORD.06.md` | BUNT/RUN/DRIVE/PASS change classes, escalation rules, commit trailers |
 | Git split rule | `DEV-ACCORD.10.md` | Current-branch publish default; branches/PR chains/worktrees/forks require human authorization |
 | Registry | `projects.yaml` | Project index and canonical plan pointers |
 | Capability vocabulary | `dev-docs/_root/contracts/README.md` | Shared cross-project capability grammar; read before naming/declaring what a project can do for another |
@@ -88,7 +88,7 @@ Expanded to the full reading sequence:
 
 **Properties:**
 
-- The trail is sequential. Each step depends on the prior steps being read.
+- The current trail is sequential. Historical DEV-ACCORD.02 and .06 are optional references, not steps.
 - The entry step is runtime-specific (`CLAUDE.md` for Claude Code; `AGENTS.md` for other GC-conformant agents). The rest are universal.
 - The vocabulary step (`REVIEW-GRAMMAR.md`) makes single-word session commands — normalize, validate, adversarial audit, de-stale — unambiguous without explanation in every session.
 - The local context step is project-scoped. It varies per project but always follows the DEV-PATH / DEV-PLAN shape defined in this portfolio.
