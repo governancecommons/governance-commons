@@ -104,7 +104,7 @@ community participation around its governance pillars. Its name and brand
 identify that initiative and its website, not a software suite, standards
 family, coding method, or repository-governance system.
 
-Protocols, practices, specifications, and software discussed here stand on
+Protocols, practices, specifications, and software discussed here are to have
 their own names, owners, versions, repositories, and evidence. Governance
 Commons may convene work, compare sources, recommend improvements, and link to
 independent artifacts. Association with the initiative does not make an
