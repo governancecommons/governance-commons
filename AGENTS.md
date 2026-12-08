@@ -6,3 +6,8 @@ For review commands, use [docs/REVIEW-GRAMMAR.md](docs/REVIEW-GRAMMAR.md). Repor
 
 This file is the GC cross-agent bootstrap for this repository. Some runtimes auto-discover it; others need a host, adapter, or explicit instruction to read it. Any agent claiming GC conformance must read it before acting.
 
+Governance Commons is the initiative and meeting place described in
+`docs/charter.md` (GC-CHARTER-007). This bootstrap applies to this repository;
+it does not make GC a coding or repository-governance authority over independent
+protocols, standards, tools, or their repositories.
+

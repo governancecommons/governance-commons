@@ -1,8 +1,8 @@
 # CLAUDE.md — Claude Code bootstrap (governance-commons)
 
-Read [`passes/dev-accord/DEV-ACCORD.03.md`](passes/dev-accord/DEV-ACCORD.03.md) before taking any action. That file is the canonical agent onboarding protocol — reading order, portfolio rules, ecosystem overview, and planning doc roles.
+Read [`passes/dev-accord/DEV-ACCORD.03.md`](passes/dev-accord/DEV-ACCORD.03.md) before taking any action in this repository. Its earlier portfolio-wide language is limited by GC-CHARTER-007: standalone projects own their instructions and release decisions.
 
-This file is Claude-specific. All governance lives in `governance-commons/`.
+This file is Claude-specific. Governance Commons initiative instructions live in this repository; independent software and standards keep their own authority.
 
 ---
 

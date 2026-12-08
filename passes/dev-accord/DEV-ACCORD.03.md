@@ -15,8 +15,14 @@
 
 ## Summary
 
-The canonical onboarding protocol for any agent operating in this portfolio.
-Agent-agnostic. Any GC-conformant agent reads this file before starting work.
+**Prospective scope (2026-12-08):** GC-CHARTER-007 makes Governance Commons an
+initiative and meeting place, not a coding or repository-governance authority
+over independent projects. This onboarding describes work in the GC repository
+and historical GC-governed projects only. Standalone protocols, practices,
+standards, and tools use their own instructions and release authorities.
+
+The local onboarding protocol for agents editing this initiative repository.
+Agent-agnostic. Historical cross-portfolio adoption is described below.
 Agent-specific bootstrap files are adapters that point here and contain no
 portfolio governance. Bootstrap-file conformance is governed by
 DEV-ACCORD.04.
@@ -150,7 +156,7 @@ Each subdirectory is an independent project with its own planning docs. See
 
 | Folder | What it is |
 | --- | --- |
-| `governance-commons/` | Portable GC standards — CANON, DEV-ACCORD, Agent Dossier, Agent Matrix. ONS is independently maintained at `jj-ervin/ons`; GC adopts it downstream (migrated 2026-11-30; this repo's nested copy not yet retired) |
+| `governance-commons/` | Governance Commons initiative, research, public explanation, and historical standards/tooling records. Agent Dossier, Agent Matrix, and ONS are independently named and versioned; historical GC pins do not make them current GC products. |
 | `dxp-org/` | DevXToolkit — developer experience tools portfolio |
 | `eco/`, `eco-edge/`, `eos/` | Eco ecosystem — AI governance platform |
 | `arche/`, `cockpit/`, `elan/` | Other active projects |
