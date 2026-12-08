@@ -1,4 +1,11 @@
-# Adopters — Governance Commons
+# Historical adopter intake — Governance Commons umbrella
+
+**Status (2026-12-08): Closed to new umbrella declarations.** Governance
+Commons is an initiative for research, discussion, and suggestions, not a
+standards family or conformance program. The historical instructions and empty
+table below remain as records of the earlier approach. New adoption and
+validation claims belong to the independently named owning project and its
+exact version.
 
 This file lists projects and organizations that have declared conformance with one or more
 named Governance Commons specifications at named versions. Declarations are self-reported;
@@ -6,7 +13,7 @@ Governance Commons does not operate a certification program.
 
 ---
 
-## How to add your project
+## Historical submission guidance (inactive)
 
 1. Choose the named specification and exact version your system implements.
 2. Check the support matrix in
@@ -34,7 +41,7 @@ criteria matrix and badge embedding instructions.
 
 ---
 
-## Conformance profiles
+## Historical conformance profiles
 
 | Profile | Meaning |
 | --- | --- |

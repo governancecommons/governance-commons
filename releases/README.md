@@ -1,5 +1,10 @@
 # Umbrella release compatibility verification
 
+**Historical status (2026-12-08):** The GC v1.2.0 umbrella pins and checks below
+remain reproducible records. Governance Commons no longer names a new software
+or standards release family. Future releases and compatibility claims belong
+to the independent owning projects.
+
 RFC-0001 A-2 requires release pins to be validated from component compatibility
 data. The source is Agent Matrix's `versioning.normative_compatibility` at an
 explicit Git commit. The command resolves component release tags to immutable

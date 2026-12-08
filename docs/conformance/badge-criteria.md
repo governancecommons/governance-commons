@@ -1,5 +1,11 @@
 # Conformance Badge Criteria — Governance Commons
 
+**Historical status (2026-12-08):** This document records the former GC
+umbrella badge proposal. Governance Commons no longer names a standards family
+or issues new umbrella adoption or conformance badges. Each independent
+protocol or specification owns any current validation criteria and claims.
+Existing versioned records remain evidence of their original scope.
+
 **time.loc:** 2026-06-08T00:00:00Z  
 **Defined in:** PASS-5 (GC-5-H-02)
 
