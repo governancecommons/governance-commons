@@ -851,3 +851,15 @@ need the competent human authority and reviewable record, but no new GC-PASS
 entry is required solely to make a change legitimate. The earlier authority
 table and agent boundary bullets describe the historical process; read them
 with this prospective amendment.
+
+---
+
+## 2026-12-08 — Research, standards and institutional governance direction
+
+Under [GC-CHARTER-008](docs/charter.md#gc-charter-008--research-standards-and-institutional-governance-mission), the founding maintainer has confirmed that Governance Commons is an independent research, standards and institutional governance initiative, not a software development organization.
+
+The earlier PRODUCT CONTEXT, two-layer product stack, commercial product tracks, and umbrella software release path are historical descriptions and no longer direct prospective GC work. Independent projects retain their own development plans, product strategies, interoperability contracts, and release authorities. GC neither owns their development obligations nor depends on their release cadence for its research mission.
+
+The existing GC-STR-001A–P strategic work remains the basis for development of the four pillars, Authority–Responsibility–Accountability as peer principles of Responsible Governance, common governance vocabulary and institutional grammar, Ostrom and Simon foundations, polycentric institutional architecture, normative/operational/assurance domains, standards engagement, and public education. Research and candidate proposals must not be confused with normative adoption, implementation or validated conformance.
+
+GC work proceeds through existing planning records and proportionate engineering and research practices; mandatory PASS/RUN and PLAY bookkeeping remain retired. Historical phases, decisions, evidence and independently versioned artifacts remain intact. No replacement roadmap, software initiative, release declaration or normative adoption is created by this amendment.
