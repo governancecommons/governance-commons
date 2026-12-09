@@ -229,3 +229,15 @@ Website HTTPS verification failed in this environment. Earlier site-launch recor
 Founder/maintainer direction to advance resolves the umbrella public label in favor of the already-declared `v1.2.0`; no version reset is required. Fresh-clone candidate CI now proves ONS and Dossier through Registry commit `5987cd9` and GitHub Actions run `37711763406`. Independent clean installs prove that public Python 0.2.0 and npm 0.1.1 install and execute the ONS validator. Those published artifacts remain older than current source: Python 0.2.0 does not expose Dossier, and npm 0.2.0 is unpublished.
 
 The site candidate at `cd6c6b1` contains pinned install commands and corrects the prior false statement that Python 0.2.0 included Dossier validation. GitHub Pages rejected the custom-domain binding because `governancecommons.org` is not verified for the `governancecommons` organization. The current review therefore keeps the manifest `planned`. Advancing it to `ready` requires canonical HTTPS deployment plus an explicit coordinated SDK package-version/publication decision; neither is inferred from source CI.
+
+---
+
+## 2026-12-08 — Superseding publication direction
+
+Under [GC-CHARTER-008](docs/charter.md#gc-charter-008--research-standards-and-institutional-governance-mission), Governance Commons is not a software development organization. Its prospective delivery focus is research, governance frameworks, standards-oriented work, vocabulary, assessment guidance, education and publication.
+
+The software-oriented v1.2.0, v1.3.0 and v2.0.0 plans above are retained as historical records, not active obligations of the initiative. No package upload, umbrella release, new version, tag, deployment, or software publication is authorized merely by an earlier plan. Independent software owners decide their own release scope and cadence. A historical planned or blocked release is not made ready, complete or validated by retiring it as a GC obligation; existing manifest states, pins, test evidence, publication records and unresolved assurance findings retain their original meaning.
+
+GC publications should be reviewed for source traceability, clarity of normative versus informative status, accurate implementation and assurance claims, applicable licensing, and authorized public disclosure. The website is the initiative's publication medium. This is a prospective scope clarification, not a new release gate or administrative lifecycle.
+
+No historical version identity, package, published schema, license or compatibility contract is altered by this amendment. Any future change to such an artifact requires its own competent authority and appropriate compatibility and publication decision.
