@@ -134,9 +134,10 @@ corresponding PASS changelog entry, creating a discrepancy between declared and 
 **Impact:** Silent policy drift; undetectable compliance violations; replay of stale artifacts.
 
 **Mitigations:**
-- **PASS changelog requirement** (`agent-dossier.yaml` `compliance_layer`):
-  `pass_changelog_required_for_standard_changes: true`. Systems MUST record a PASS entry
-  for every standard-level change.
+- **Change provenance**: Standard-level changes require a reviewable decision,
+  author, scope, compatibility impact, and exact artifact revision. Historical
+  `pass_changelog_required_for_standard_changes` declarations do not impose
+  new PASS bookkeeping after the 2026-12-08 DEV-ACCORD.00 amendment.
 - **Telemetry trace requirement**: `trace_required_for_runtime_mutations: true`. Runtime
   mutations emit a telemetry event with `event_type: action` or `event_type: decision`,
   preventing silent changes.
@@ -171,21 +172,21 @@ actions, particularly if the envelope contained erroneous or harmful instruction
 
 ---
 
-### R-02: Missing PASS entry for a material governance change
+### R-02: Missing provenance for a material governance change
 
-**Threat:** A governance change is applied without a PASS entry, making it impossible to
+**Threat:** A governance change is applied without a change record, making it impossible to
 determine when, by whom, and why the change was made.
 
 **Impact:** Incomplete audit trail; compliance certification failure.
 
 **Mitigations:**
-- PASS changelog entries are **required** for all standard-level changes. Any PASS entry
-  MUST carry `pass_id`, `timestamp`, `specification_version`, `change_type`, `summary`,
-  `authoring_agent`, and `compatibility_impact` (`pass_changelog_schema`).
-- Ecosystem-level decisions require GC-PASS entries in `passchangelog.md` at the
-  governance-commons root (AL:2).
-- **Telemetry event**: `event_type: pass_written` is emitted when a PASS entry is recorded,
-  adding a second independently verifiable record.
+- Material changes require a reviewable record of the decision, timestamp,
+  specification version, change type, summary, author, compatibility impact,
+  and exact artifact revision. Historical PASS records remain valid evidence.
+- Ecosystem-level decisions require the competent AL:2 maintainer decision;
+  a new GC-PASS entry is not mandatory.
+- Telemetry may record the decision or change event where an emitting runtime
+  exists; absence of `pass_written` is not a failure for new work.
 
 ---
 
@@ -410,4 +411,4 @@ They are tracked for resolution in later PASSes.
 
 ---
 
-*This document is authoritative at AL:2. Changes require a GC-PASS entry.*
+*This document is authoritative at AL:2. Changes require the competent maintainer decision and reviewable evidence.*

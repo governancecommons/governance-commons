@@ -994,6 +994,15 @@ standard or close project, publication, or release gates.
 
 Hosted PR #9 checks subsequently passed at implementation commit `9effdd70ee89e9cab78e0523ad901f3c1fb8fc0a` across the registry and evaluator 3-OS × 2-Python matrices, schemas, OBDD, release compatibility, and lint. This supersedes only the pending-CI statement above; independent review, registration, real-target proof, and owner acceptance remain open.
 
+## 2026-11-18 — Shared direction-review and evidence-linked planning adoption
+
+GC-PASS-0026.00 adopts the reusable parts of CRA's direction-review pilot into
+`gc.profile.direction-review` and DEV-ACCORD.00. The profile remains a GC-AUDIT
+review method; DEV-DOCS remains the only project-planning authority. CRA adoption
+is the first consuming migration. Portfolio template and validator enforcement
+for DEV-ACCORD-CI-50 through CI-52 remains active follow-up until the Governance
+Kit and GC-AUDIT checks enforce the amended contract.
+
 ## 2026-10-28 — GC-AUDIT-ZTA-001F security remediation candidate
 
 **PROPOSED; owner review required.** A dedicated branch based on current `main`
@@ -1027,6 +1036,44 @@ PR #12 code commit `1a447c6d3a97315f7a07f49412f4f7d9ec542e56` subsequently passe
 ## 2026-10-28 — GC-AUDIT-A11Y-001 portable accessibility audit review candidate
 
 **PROPOSED — owner review required; milestone acceptance blocked.** The focused `gc-audit-a11y-001` branch adds a standalone, read-only Chromium/axe accessibility profile with all 55 active WCAG 2.2 A/AA criteria, ten assessment domains mapped to the unchanged 18-procedure draft, manual-review templates, bounded HTTPS-origin and six-page target scope, evidence-linked JSON/Markdown export, and immutable reverification linkage. The live governancecommons.org sample substituted `/ecosystem/` for unavailable `/components/`; it observed two contrast failures on `/release/` and retained 56 automated incomplete nodes for manual review. The machine report, pilot, integration limits and AC-01 through AC-12 matrix live in `gc-audit/reports/a11y-001-*`. Local A11Y tests and independent clean install passed 8/8; existing ZTA regression passed 206/206. The inherited HCI schema tests and Level 1 REVIEW-GRAMMAR topology check fail; exact-head hosted CI remains pending. Existing universal website target and cross-domain evidence/report contracts are specification-only or ZTA-specific, so literal AC-01 reuse is partial pending owner decision on the narrow compatibility resolution. No manual keyboard/screen-reader evaluation, WCAG conformance, public website edit, merge, deployment or release is claimed. `AGENTS.md` was checked and its onboarding pointer remains current. The session preflight stamp was posted late and disclosed.
+
+## 2026-12-06 — GC-SEP ONS-014 dependency reconciliation candidate
+
+The independent ONS repository's post-v1.3.0 normative additions support corrected specification v1.4.0. ONS PR #13 and GC SDK PR #14 passed hosted checks and merged as `574d4476c22ed8ed077715b596455bda67874da6` and `4d1576c90041b0518e7022361de79873551c312f`. SDK Python and TypeScript 0.2.1 candidates align all 13 casing domains to the exact ONS source digest; canonical local and remote main heads match. The ONS version mismatch within GC-SEP-003 is resolved. GC-SEP-003 as a whole and other GC-SEP-002–007 rights, disposition, integration and assurance gates remain open. See `docs/assessments/GC-SEP-002-007-2026-12-06.md`; this entry does not close a PASS gate.
+
+## 2026-12-07 — GC-STR-001N–P local research increment
+
+The maintainer authorized GC-STR-001A–P reconciliation and N–P research integration. Local and remote GC `main` match at `8703a9e`; detailed December 3 A–M records were not recovered from the inspected workspace or available Git history. N–P are registered locally as assessed/proposed research in `docs/assessments/GC-STR-001-research-registry.json`, with source and applicability assessments, architecture/asset reconciliation, and validation in the companion `GC-STR-001*.md` files. These are private local drafts. No AL:2+ strategic decision, normative adoption, implementation in an owning specification, PASS closure, public publication, or release is claimed. The detailed A–M recovery and subsequent owner decision/implementation gates remain open.
+
+## 2026-12-07 — GC-STR-001 recovery and validator assurance increment
+
+Recovery record `RR-REC-0001` at independent Research Registry `957767b` supplies A–M subject mappings, D01–D15 summaries, eight target bodies, five maturity stages and the earlier Ostrom N approval. The later Simon N approval is preserved separately. Exact historical requirements remain missing; twenty new `GC-STR-NEW-*` candidate texts are identified as reconstruction, not recovered approval. The private GC register now has 17 workstreams, 9 sources, 25 candidates and six applicability records linked to pinned independent Research and Standards Registry IDs. The private acceptance package consolidates decision and publication gates. Public-safe validator hardening, regression tests and Level 1 audit remediation are the current repository increment. No normative adoption, institutional establishment, cross-system OpenID conformance, PASS closure or release is claimed.
+
+## 2026-12-07 — GC-SEP-002–007 ONS and interface continuation
+
+The independent ONS `main` checkout and remote match at `574d4476`, declare 1.4.0, pass strict validation with zero findings and 198 tests. GC SDK `main` and remote match at `4d1576c`, pass 234 Python tests and npm checks, and match all 13 ONS casing domains at the pinned `ons.yaml` digest. Portal with its exact locked Observatory Core checkout passes 367 tests with one skip. The 38 asset candidates are classified for retention in current owning repositories; five versioned interfaces and SHA-256 receipts are in local `.scratch/gc-sep-002-007-20261207/`. A public WWW ONS status correction passed local checks and was committed as `a497321`, but GitHub rejected a direct push because PR checks are required. DEV-ACCORD.10 requires explicit split authorization before opening a branch. Rights, six PCR role links, remaining interface qualification and full assurance keep GC-SEP-002–007 open; no PASS closure is claimed.
+
+## 2026-12-07 — GC-STR-001 strategic framework resolution
+
+The pinned independent recovery record `RR-REC-0001` at `jj-ervin/research-registry@e1159c69c98ee218bc21a4ca0a0f75fea8d59b52` adds direct A–M user approval and distinct assistant-recorded Ostrom N and D10–D15 approval provenance. The existing private `docs/assessments/GC-STR-001A-P-reconciliation-2026-12-07.md` now contains the completed A–P strategic framework synthesis: four pillars and ARA, Ostrom and Simon foundations, governance levels and domains, eight target institutional bodies, five maturity stages, CGV, independent research/standards registry applicability, existing specification relationships, and source-to-decision-to-evidence assurance. The linked N–P assessment, CGV crosswalk, delegation crosswalk and register remain the detailed evidence. Exact historical A–M and N.01–N.20 wording was not recovered; present-day synthesis and `GC-STR-NEW-001`–`020` are explicitly identified as reconstruction, not historical text. The strategic framework deliverable is complete; this does not enact new GC normative obligations, constitute bodies, establish operational conformance, publish private material or close a PASS gate. Current local validation: private register 17 workstreams/9 sources/25 candidates/6 applicability records passes; public validator checks both pinned external registry ID sets; seven validator regressions pass.
+
+## 2026-12-07 — GC-SEP-002–007 remote publication reconciliation
+
+WWW PR #41 merged the previously local ONS/SDK source-status correction as `8701e002eff301a70f5b05c224f20627ee1d8396`; both PR checks and post-merge Pages run `47881291954`, including live-content verification, passed. The earlier statement that this correction was unpublished is superseded. The 38-asset retention register, five-interface inventory and six unlinked PCR role classifications were hash-verified in the existing private `.scratch/gc-sep-002-007-20261207/` receipt. GC Level 1 and 43-record PLAY validation pass. GC-STR-001's strategic framework deliverable is already complete and was not reopened. GC-SEP-002–007 each remain open for the distinct role, rights, dependency, disposition, interface or assurance evidence named in `docs/assessments/GC-SEP-002-007-2026-12-06.md`; the CRA result remains blocked. No asset or independent repository was moved, and no PASS gate is closed by this evidence update.
+
+## 2026-12-08 — GC-SEP-002–007 control closure decision
+
+The maintainer authorized closure of controls whose original acceptance evidence is met at the approved retain-in-place scope. Using the original GC-SEP-001B execution plan and the existing evidence receipts, **GC-SEP-002, 003, 004 and 005 are closed**: repository boundaries and preservation; brand/content retention without transfer; standards/SDK/independent ONS allocation; and the existing public WWW/private Portal boundary with observed schema and publication checks. No migration or domain cutover occurred, so transfer and cutover rollback exercises are inapplicable. The full decision and exact evidence limits are in the private `docs/assessments/GC-SEP-002-007-2026-12-06.md`.
+
+**GC-SEP-006 remains open** only for publication of the reviewed WWW schema-copy Apache notice correction: Agent Dossier site license text is already on remote `main` at `f8fc508`, while WWW correction `db97857` is committed locally and the direct push was rejected by its required-PR/two-check rule. **GC-SEP-007 remains open** for applicable integration assurance: PCR registration and bounded component checks passed, but the validated GC-root CRA 23/23 requirement assessment remains blocked and did not execute target code. These are specific outstanding criteria, not a generic asset-rights block. No PASS gate or release is closed.
+
+## 2026-12-08 — GC-SEP-006 notice publication and closure
+
+The maintainer authorized the required WWW PR path. WWW PR #42 merged the four-file Apache schema-copy notice correction as `3f137935696dcea0c4af610e41eee403ac10e860`; both required checks and exact-head Pages run `48019838708` passed. The live versioned `LICENSE` URL returned HTTP 200 with text matching the committed source. WWW local and remote `main` match, with unrelated local site edits preserved. **GC-SEP-006 is closed** at the approved retain-in-place scope. **GC-SEP-002–006 are closed; GC-SEP-007 remains open** solely for the named applicable integration-assurance criterion. No PASS gate or release is closed.
+
+## 2026-12-08 — GC-SEP-007 integration acceptance decision
+
+**GC-SEP-007 is closed** at the approved retain-in-place scope. The original acceptance row required integration validation and PCR registration with PCR validator plus applicable CRA/DCP/DXP evidence. PCR remote registration at `f99b0f6` has structural/schema checks and 45 passing tests; pinned ONS/SDK, Portal/Core, WWW publication, and GC-root hosted checks provide bounded integration evidence at the revisions recorded in the private assessment and interface register. The GC-root CRA report remains **blocked** despite 23/23 requirements assessed because it executed no target code; older product CRA audits are also blocked. Their audit and release outcomes are not changed. DCP/DXP are not adopted runtime integrations for this retention decision. **GC-SEP-002–007 are closed as separation controls.** IF-001–005's recorded consumer/version, runtime, authority, compatibility and retirement limits still constrain broader claims. No PASS gate or release is closed; the detailed scoped rationale is in `docs/assessments/GC-SEP-002-007-2026-12-06.md`.
 
 ---
 

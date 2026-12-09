@@ -318,6 +318,89 @@ this PASS, documents why the planning doc standard is withdrawn or replaced, and
 whether conformant docs retain their H1 format or require migration.
 Until such a PASS exists, DEV-ACCORD.00 is the governing standard.
 
+---
+
+## Amendment — 2026-11-18 — Evidence-linked planning and shared direction review
+
+### Problem corrected
+
+The canonical DEV-DOCS types correctly separate history, execution, tracks, and
+release truth, but the baseline DEV-PLAN contract does not require enough detail
+to distinguish an aspiration from closable work. Some projects created local gap
+plans with stronger acceptance-evidence fields, producing a second planning
+surface beside DEV-PLAN.
+
+CRA supplied the concrete pilot that exposed this gap. Its reusable review rules
+are adopted here; its project-specific work queue remains CRA state and must live
+in CRA DEV-DOCS.
+
+### DEV-PLAN work-item contract
+
+An active P0 or P1 DEV-PLAN item MUST identify:
+
+- a stable work-item ID and priority;
+- an owner or explicitly unassigned owner;
+- the next action;
+- the acceptance evidence required to call the item closed;
+- the applicable closure stage: `open`, `spec-complete`, `release-complete`, or
+  `runtime-complete`;
+- an exact source or candidate identity when the work depends on a particular
+  revision, package, deployment, report, or captured folder.
+
+Lower-priority items SHOULD use the same fields. A linked specification or audit
+may carry the details, but DEV-PLAN remains the sole current-work authority and
+must link to that evidence.
+
+### DEV-RELEASE result separation
+
+DEV-RELEASE MUST keep these statements distinct when they apply:
+
+1. audit or assessment outcome;
+2. supported maturity;
+3. human release decision.
+
+Build, test, audit, or documentation success does not by itself authorize a
+release. A release candidate records its immutable identity, intended audience,
+platform, and distribution channel.
+
+### Direction review profile
+
+`gc.profile.direction-review` is a portable GC-AUDIT review profile under the
+existing REVIEW-GRAMMAR operations. It is not a new DEV-DOCS type or command
+verb. Its 12 questions and Stranger Test may identify work, but accepted work is
+then recorded in DEV-PLAN, durable decisions in DEV-PATH, parallel lanes in
+DEV-TRACKS, and release truth in DEV-RELEASE.
+
+Review artifacts and hardening records are evidence inputs. They MUST NOT remain
+an independent active queue after their accepted work is migrated to DEV-PLAN.
+
+### Completion semantics
+
+`runtime-complete` requires all four of the following:
+
+- the mechanism runs in the intended environment;
+- a test or check can detect relevant breakage;
+- the result is observable and retained as evidence;
+- a newcomer can use the published instructions to complete the workflow.
+
+The profile's Stranger Test records the first blocked step across acquisition,
+representative use, evidence production, evidence verification, and
+update/recovery. Partial proof remains partial.
+
+### Cluster invariant additions
+
+**DEV-ACCORD-CI-50 — Active work has acceptance evidence**
+Every active P0/P1 DEV-PLAN item names its owner, next action, acceptance evidence,
+and closure stage. Revision-dependent work also names the exact source identity.
+
+**DEV-ACCORD-CI-51 — Release truth has three separate results**
+Audit outcome, maturity, and release decision are distinct statements; no one
+result silently promotes either of the others.
+
+**DEV-ACCORD-CI-52 — Review profiles do not become parallel plans**
+GC-AUDIT profiles may generate findings and recommendations, but accepted current
+work moves into DEV-PLAN and the profile output remains evidence.
+
 [HANDOFF]
 next_action: ONS namespace registration for DEV-PATH, DEV-PLAN, DEV-RELEASE, DEV-TRACKS
   as named planning doc types (separate ONS PASS)
