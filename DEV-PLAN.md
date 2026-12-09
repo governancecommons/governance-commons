@@ -1027,3 +1027,20 @@ PR #12 code commit `1a447c6d3a97315f7a07f49412f4f7d9ec542e56` subsequently passe
 ## 2026-10-28 — GC-AUDIT-A11Y-001 portable accessibility audit review candidate
 
 **PROPOSED — owner review required; milestone acceptance blocked.** The focused `gc-audit-a11y-001` branch adds a standalone, read-only Chromium/axe accessibility profile with all 55 active WCAG 2.2 A/AA criteria, ten assessment domains mapped to the unchanged 18-procedure draft, manual-review templates, bounded HTTPS-origin and six-page target scope, evidence-linked JSON/Markdown export, and immutable reverification linkage. The live governancecommons.org sample substituted `/ecosystem/` for unavailable `/components/`; it observed two contrast failures on `/release/` and retained 56 automated incomplete nodes for manual review. The machine report, pilot, integration limits and AC-01 through AC-12 matrix live in `gc-audit/reports/a11y-001-*`. Local A11Y tests and independent clean install passed 8/8; existing ZTA regression passed 206/206. The inherited HCI schema tests and Level 1 REVIEW-GRAMMAR topology check fail; exact-head hosted CI remains pending. Existing universal website target and cross-domain evidence/report contracts are specification-only or ZTA-specific, so literal AC-01 reuse is partial pending owner decision on the narrow compatibility resolution. No manual keyboard/screen-reader evaluation, WCAG conformance, public website edit, merge, deployment or release is claimed. `AGENTS.md` was checked and its onboarding pointer remains current. The session preflight stamp was posted late and disclosed.
+
+---
+
+## 2026-12-08 — Current execution direction: research and governance
+
+The maintainer-approved [GC-CHARTER-008](docs/charter.md#gc-charter-008--research-standards-and-institutional-governance-mission) controls prospective GC execution. The older CURRENT EXECUTION POSITION, product path, software release trains and PASS-based sequencing above are historical wherever inconsistent with the charter and the prospective retirement of PASS/RUN.
+
+Continue the existing GC-STR-001A–P work rather than restart strategic planning:
+- Reconcile and integrate existing strategic research and framework materials, distinguishing approved direction from individual candidate requirements.
+- Advance the Common Governance Vocabulary and institutional grammar using existing definitions and research, reconciling overlapping terminology rather than duplicating it.
+- Continue interdisciplinary research and the existing international standards discovery, applicability assessment, and engagement work.
+- Develop technology-neutral governance frameworks, guidance, assessment and conformance criteria, distinguishing proposals, acceptance, implementation and demonstrated conformance.
+- Prepare accurate public research, educational and governance material for the website, subject to applicable publication review.
+
+Outstanding SDK/package publication, orchestration, registry, portal, runtime, tooling, and independent implementation work is not a standing GC development obligation. Retain its historical status and evidence; any continuation belongs to the competent independent project owner, or to an explicitly justified GC research demonstration. Existing implementation gaps are not marked complete or passed by this change.
+
+Reconcile pending local strategic records and repository separation evidence before integrating their contents. This amendment does not publish those records, establish their validation, approve individual candidate requirements, or close any historical release or assurance item.
