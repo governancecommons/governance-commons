@@ -120,3 +120,17 @@ historical records remain valid evidence at their original versions. Their
 replacement or transfer requires an explicit, versioned compatibility and
 publication decision by each owning project. This entry itself performs no
 rename, transfer, release, or change to a published contract.
+
+---
+
+## GC-CHARTER-008 — Research, standards and institutional governance mission
+
+**Founder direction, 2026-12-08.** Governance Commons is an independent, open research, standards and institutional governance initiative, not a software development organization. Its mission is to advance responsible, interoperable governance of human–AI and multi-agent institutions.
+
+Its four pillars are Human Dignity, Interoperability, Shared Trust Principles, and Responsible Governance. Authority, Responsibility, and Accountability are peer principles of Responsible Governance. The initiative develops its intellectual and institutional foundations through interdisciplinary research, including the work of Elinor Ostrom and Herbert A. Simon; polycentric governance, separation of powers, checks and balances, subsidiarity, meaningful human oversight, and institutional accountability; and normative, operational, and assurance domains.
+
+The initiative's substantive activities are research, governance framework development, common governance vocabulary and institutional grammar, standards research and engagement, technology-neutral assessment and conformance criteria, public education, and publication. It may develop and propose governance guidance and standards-oriented work without representing independently owned specifications as a GC standards family. Research findings, proposals, normative adoption, implementation, and validated conformance are distinct states.
+
+Software products, SDKs, CLIs, runtimes, portals, and implementation services are not standing development obligations of Governance Commons. Independent implementations retain their own owners, names, repositories, licensing, versioning, and release decisions. Demonstrations or reference implementations are optional and must serve an identified research or governance objective; existing technologies are preferred where adequate. The public website serves research, publication, education, and community engagement, not a mandatory software distribution train.
+
+This entry clarifies GC-CHARTER-007 and supersedes prospective software-product and umbrella-release obligations in earlier planning records. It does not erase historical work, alter published contracts or licenses, certify an implementation, approve a candidate requirement, or declare a release complete. The existing strategic research and governance framework remain in scope.
