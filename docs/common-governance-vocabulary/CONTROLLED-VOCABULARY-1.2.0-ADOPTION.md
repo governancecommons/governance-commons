@@ -1,6 +1,6 @@
 # CGV controlled edition 1.2.0 — adoption record
 
-**Status:** Proposed MINOR change. Adoption is pending the maintainer's decision below. Until it is recorded, [edition 1.1.0](CONTROLLED-VOCABULARY-1.1.0.md) governs.
+**Status:** Adopted MINOR change by maintainer decision on 12 December 2026 at the exact artifact hash below.
 
 **Basis:** On 12 December 2026, in the #GovernanceCommons Claude project, the maintainer replied "go aheasd" [sic] to a proposal to draft the next controlled edition covering the revision group: authorization, capability, exception, delegation, consent, assurance, competence, and authority, with *rule* and *norm* still deferred. That reply directed drafting only; it is not a decision to adopt. Edition 1.2.0 builds on [edition 1.1.0](CONTROLLED-VOCABULARY-1.1.0.md), adopted on 12 December 2026 in its [adoption record](CONTROLLED-VOCABULARY-1.1.0-ADOPTION.md), and on the [semantic foundation candidate 0.2.0](SEMANTIC-FOUNDATION-CANDIDATE-0.2.0.md) and the semantic foundation review approved in the [D01–D06 decision](REVIEW-DECISION-2026-12-12.md).
 
@@ -73,6 +73,6 @@ The hash above reflects both refinements. Neither changes an existing entry, so 
 
 Maintainer decision (AL:2, [charter authority table](../charter.md)):
 
-- [ ] Adopt edition 1.2.0 at the hash above, adding `CGV-T-0013` to `CGV-T-0024`.
+- [x] Adopt edition 1.2.0 at the hash above, adding `CGV-T-0013` to `CGV-T-0024`.
 
-Decision date and source: pending. Record the maintainer's own words and where they were given; an assistant's text is not a decision source.
+Decision date and source: 12 December 2026, #GovernanceCommons ChatGPT conversation. The maintainer replied "i approve" to the explicit decision request to approve or reject CGV 1.2.0 after review of PR 27 at commit `3b98e35e0b0dd43927cdd808d22ccbd0da3de690`. The assistant independently verified the SHA-256 above before recording the decision.
