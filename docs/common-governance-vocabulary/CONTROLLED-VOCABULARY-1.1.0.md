@@ -57,13 +57,13 @@
 
 **Positive example:** An analysis names the maintainer (person), the GC initiative (institution), and a deployment service (system) as the actors in a publication case, each identified by kind.
 
-**Negative example:** "The system decided." The actor's identity and kind are not given, and the sentence implies an institutional decision without identifying who held the right.
+**Negative example:** "The system decided." The actor's kind is given, but not which system or in what context. A software selection does not by itself carry institutional authority, and the sentence does not identify who held any applicable decision right.
 
 **Source and GC interpretation:** The [candidate register](CGV-CANDIDATE-REGISTER.md#actors-authority-and-decision-process) entry, sources O and P. The [institutional grammar candidate](INSTITUTIONAL-GRAMMAR-CANDIDATE.md) uses actor as the party a statement addresses. The canonical wording is GC's.
 
 ## CGV-T-0004 — Decision premise
 
-**Canonical definition:** Information, value, constraint, assumption, instruction, or purported authorization that was available to an actor at the time of a decision and used in choosing an action.
+**Canonical definition:** Information, value, constraint, assumption, instruction, or purported authorization that was available to an actor at the time of a decision and used in making it, including a decision not to act.
 
 **Distinctions:** A premise informs a decision; it does not justify it. A later rationale does not show that a premise was available or used at the time. A mistaken or invalid premise, including an authority claim that later proves invalid, can still have been a premise. Record an authorization premise's source separately and test its validity as its own claim.
 
@@ -123,9 +123,9 @@
 
 ## CGV-T-0009 — Permission
 
-**Canonical definition:** An allowance for an actor to perform a bounded action under stated conditions, arising from an authorization or from an applicable standing rule. A permission claim identifies its source and whether the allowance is institutional, contractual, or technical.
+**Canonical definition:** An allowance for an actor to perform a bounded action under stated conditions, arising from an effective authorization or from an applicable standing rule. A permission claim identifies its source and whether the allowance is institutional, contractual, or technical.
 
-**Distinctions:** Permission is the resulting state; authorization is the act that grants it. A technical allow flag is a technical permission and is not by that fact an institutional one. Permission to act is not a decision right, and it does not imply capability.
+**Distinctions:** Permission is the resulting state; authorization is the act that grants it. A purported authorization that is invalid, revoked, or expired creates no permission. Whether an authorization is effective for the case is assessed as a separate claim. A technical allow flag is a technical permission and is not by that fact an institutional one. Permission to act is not a decision right, and it does not imply capability.
 
 **Positive example:** A recorded maintainer decision allows an assistant to edit files in one repository until a stated date. The record names the source and classes the allowance as institutional.
 

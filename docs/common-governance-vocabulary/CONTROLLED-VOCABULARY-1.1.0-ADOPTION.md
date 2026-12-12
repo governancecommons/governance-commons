@@ -9,13 +9,13 @@
 | ID | Term | Origin | Change from candidate wording |
 | --- | --- | --- | --- |
 | CGV-T-0002 | Decision | Register (E, O); next-batch priority in candidate 0.2.0 | New GC wording; includes the choice not to act. |
-| CGV-T-0003 | Actor | Register (O, P); next-batch priority in candidate 0.2.0 | New GC wording; adds "identified with its kind." |
-| CGV-T-0004 | Decision premise | Pilot; candidate 0.2.0 | None in substance. |
+| CGV-T-0003 | Actor | Register (O, P); next-batch priority in candidate 0.2.0 | New GC wording; adds "identified with its kind." Negative example revised in maintainer review: a kind without identity and context is insufficient. |
+| CGV-T-0004 | Decision premise | Pilot; candidate 0.2.0 | "Used in choosing an action" replaced by "used in making it, including a decision not to act," matching `CGV-T-0002`. |
 | CGV-T-0005 | Decision right | Pilot; candidate 0.2.0 | "An actor competent to decide" replaced by "assigned under an identifiable governing source," removing a circular dependency on *competence*. |
 | CGV-T-0006 | Approval | Pilot; candidate 0.2.0 | None in substance. |
 | CGV-T-0007 | Evidence | Pilot; candidate 0.2.0 | None. |
 | CGV-T-0008 | Responsibility | Register (C, P); candidate 0.2.0 | Distinction from causal or moral blame stated in the entry. |
-| CGV-T-0009 | Permission | Register (P); candidate 0.2.0 | "Valid authorization" shortened to "an authorization"; validity is assessed as a separate claim under the 0.2.0 semantic convention. |
+| CGV-T-0009 | Permission | Register (P); candidate 0.2.0 | "Valid authorization" replaced by "effective authorization"; a purported but invalid, revoked, or expired authorization creates no permission, and effectiveness is assessed as a separate claim. |
 | CGV-T-0010 | Principal | Register (O, S); candidate 0.2.0 | None in substance. |
 | CGV-T-0011 | Claim | Register (E, T); candidate 0.2.0 | None. |
 | CGV-T-0012 | Provenance | Register (E, O); candidate 0.2.0 | None. |
@@ -41,7 +41,7 @@ Additive. `CGV-T-0001` is unchanged. No component contract uses a CGV identifier
 
 ## Proposed artifact
 
-SHA-256 of `CONTROLLED-VOCABULARY-1.1.0.md` as proposed: `D8F45A5EEEAD24E9F6455652F466C967AB9A289D75D9710CDEDF8EC02CBF0CA3`. Any edit before the decision changes the hash and must be recorded here.
+SHA-256 of `CONTROLLED-VOCABULARY-1.1.0.md` as proposed: `72419F6D179CCBA186AEA01088EE6D23B4A0889FBA6D39FDEEBEE4861D00FA10`. Any edit before the decision changes the hash and must be recorded here. The hash above reflects the three revisions requested in the maintainer's 12 December review of PR 26 (Permission, Decision premise, Actor negative example).
 
 ## Decision
 
