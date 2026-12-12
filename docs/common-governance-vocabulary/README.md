@@ -6,5 +6,6 @@ Current follow-up work, pending review:
 
 - [Wider candidate register](CGV-CANDIDATE-REGISTER.md): source and distinction inventory beyond the eight pilot terms.
 - [Institutional grammar analysis candidate](INSTITUTIONAL-GRAMMAR-CANDIDATE.md): worked statement analysis and tests needed before formalization.
+- [Framework reconciliation assessment, 12 December 2026](CGV-FRAMEWORK-RECONCILIATION-2026-12-12.md): exact-revision comparison with existing specifications, schemas, terminology, and authority decisions; proposed priorities and acceptance evidence.
 
 The source terms remain in their owning documents and projects. A public edition requires its own editorial and publication decision.
