@@ -1,0 +1,16 @@
+# CGV semantic foundation refinement decision — 12 December 2026
+
+**Decision source:** In the `12.12.26.03-X | #gc: CGV Semantic Foundation Refinement` conversation, Jesse Ervin explicitly replied, “Approve D01–D06 as stated in the review; I’ll provide it” and “i apporver d01-d06.” The complete review was then supplied in the same conversation as “CGV semantic foundation 0.1.0 review,” dated 12 December 2026. The reviewed candidate was repository commit `b93eae6`; the review identified reconciliation commit `9541a7c`, register/grammar commit `9a872f0`, and framework baseline commit `62a221d`. This record captures approval of the six **refinement decisions**, not adoption of the revised vocabulary or publication.
+
+| ID | Approved disposition | Scope and limit |
+| --- | --- | --- |
+| D01 | Accept the [framework reconciliation](CGV-FRAMEWORK-RECONCILIATION-2026-12-12.md) at its stated scope as a dated assessment. | Core claims were checked in the supplied review. Dossier, Matrix, ATP, and SDK line-level claims were **not independently reverified** in that review. The reconciliation's statement that `9a872f0` was unpushed is stale: `origin/main` was `18ecd07` at the start of this refinement. Neither limitation invalidates the assessment, but both must accompany its use. |
+| D02 | Approve the semantic refinements proposed in the supplied review. | Prepare one candidate 0.2.0, including competence and the revised concept distinctions. This approves development direction, not canonical definitions. |
+| D03 | Defer final `rule` and `norm` meanings; use `adopted-rule` as the interim formal-rule entry. | Direct review of the full institutional grammar primary source remains needed. |
+| D04 | Retain all seven 0.1.0 negative cases, split the denial/invalid-waiver case, and add consent, revision-drift, and post-revocation cases. | These are semantic review cases, not implementation test results. |
+| D05 | Establish identifiers, versioning, and change control before controlled-vocabulary adoption. | The 0.2.0 review keys are provisional. No identifier policy is adopted here. |
+| D06 | Preserve independently owned component contracts. | CGV crosswalks and proposals do not change Dossier, Matrix, ATP, SDK, ONS, time.loc, CRA, or their conformance claims. |
+
+The working inventory is 66 concepts (eight pilots and 58 registered candidates). Five additional concepts are entered as **intake candidates** in the register, bringing the queue to 71 without deciding that all five require independent controlled IDs. Decision and Actor lead the next semantic tranche. The proposed CGV-01–CGV-10 sequence is a planning aid: reconciliation acceptance and semantic development precede source traceability and identifier/version policy; controlled adoption follows; a machine representation is evaluated against a named use case before any implementation; crosswalk and lifecycle evidence remain separate. No new project gate or release obligation is enacted by this sequence.
+
+The [0.1.0 candidate](SEMANTIC-FOUNDATION-CANDIDATE-0.1.0.md) remains intact for comparison. The [0.2.0 candidate](SEMANTIC-FOUNDATION-CANDIDATE-0.2.0.md) is the single revised model for further review. Its terms, relations, and examples remain proposed until a later competent decision identifies the exact accepted edition and entries.

@@ -124,6 +124,20 @@ These are **editorial recommendations for review**, not adoption decisions. They
 
 These resolutions should be tested against real GC and independently owned examples before a controlled term or formal relation is accepted. A shared word may need separate scoped definitions rather than a universal one.
 
+## Additional intake after semantic foundation review — 12 December 2026
+
+The initial working inventory remains eight pilot terms plus 58 rows here, or **66 concepts**. The approved D01–D06 refinement direction adds five **candidates for disposition**, bringing the working queue to **71**. They may ultimately become relations, attributes, scoped aliases, or independent terms; none is accepted as a controlled term by being listed. See the [review decision](REVIEW-DECISION-2026-12-12.md) and [revised candidate](SEMANTIC-FOUNDATION-CANDIDATE-0.2.0.md).
+
+| Additional candidate | Proposed question for review | Initial disposition |
+| --- | --- | --- |
+| Institutional competence | Does the actor have the applicable power to decide, grant, approve, adopt, or dispose of this case? Separate institutional standing from skill or technical access. | Develop in 0.2.0; source and owner review pending. |
+| Adopted rule | Was a rule established by competent authority and applicable to this case? Separate formal adoption from rule-in-use. | Develop as interim 0.2.0 entry; broader rule/norm boundary deferred. |
+| Capability claim | Who asserted an ability, under what conditions, and what evidence supports actual capability? | Develop distinction in 0.2.0; independent ID undecided. |
+| Accountability forum | Before which party or body must an actor answer, and what powers of question, judgment, and consequence exist? | Next-batch candidate; Bovens is research intake, not GC policy adoption. |
+| Authorized state | What continuing allowance results from an authorization act, standing rule, or other source at a given time? | Next-batch candidate; may resolve as a time-scoped attribute of permission. |
+
+Prioritize **Decision** and **Actor** in the next vocabulary tranche, followed by the other undefined endpoints of the 0.2.0 relationship tests. Retain all earlier rows for source-by-source disposition.
+
 ## Disposition queue
 
 For **each row**, the next review records: exact source passage or artifact revision; original-domain meaning; proposed GC wording; example and counterexample; overlap with CPG, review grammar, ecosystem labels, and independent specifications; affected decision owner; and a disposition of **reference**, **revise**, **split**, **defer**, **exclude**, or **accept**. Acceptance requires the competent decision and exact revision. The eight pilot entries already have fuller working text; they are still not canonical controlled terms.

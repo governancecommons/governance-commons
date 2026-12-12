@@ -8,5 +8,7 @@ Current follow-up work, pending review:
 - [Institutional grammar analysis candidate](INSTITUTIONAL-GRAMMAR-CANDIDATE.md): worked statement analysis and tests needed before formalization.
 - [Framework reconciliation assessment, 12 December 2026](CGV-FRAMEWORK-RECONCILIATION-2026-12-12.md): exact-revision comparison with existing specifications, schemas, terminology, and authority decisions; proposed priorities and acceptance evidence.
 - [Semantic foundation candidate 0.1.0](SEMANTIC-FOUNDATION-CANDIDATE-0.1.0.md): proposed meanings for the eight pilot and twelve dependency concepts, typed relationship tests, and negative cases; pending term-level review and adoption.
+- [12 December refinement decision](REVIEW-DECISION-2026-12-12.md): D01–D06 approved for candidate development at bounded scope, with component evidence and synchronization qualifications.
+- [Semantic foundation candidate 0.2.0](SEMANTIC-FOUNDATION-CANDIDATE-0.2.0.md): single revised review model; preserves 0.1.0 history and the full 71-item working intake without adopting controlled terms.
 
 The source terms remain in their owning documents and projects. A public edition requires its own editorial and publication decision.
