@@ -1,6 +1,6 @@
 # CGV-T-0001 accountability revision — 12 December 2026
 
-**Status:** Proposed MAJOR change, pending maintainer decision. Nothing in this record is adopted until the decision section below is completed at the exact artifact hash.
+**Status:** Adopted MAJOR change, 12 December 2026. The maintainer's decision is recorded in the decision section below, at the exact artifact hash.
 
 **Basis:** A review of commit `6ecfc2f` found that [edition 0.1.0](CONTROLLED-VOCABULARY-0.1.0.md) defines the answerable party as "an identified actor," while the [0.2.0 candidate](SEMANTIC-FOUNDATION-CANDIDATE-0.2.0.md), the source, and the edition's own negative example all require a person or institution. The maintainer supplied the full Bovens article and directed that the fixes be drafted with page citations.
 
@@ -20,13 +20,17 @@
 
 ## Proposed artifact
 
-SHA-256 of `CONTROLLED-VOCABULARY-1.0.0.md` as proposed: `6CCE5281231755BCC164B8E3139EF3AA3171B44DE61360A48DEC38947637D36F`. Any edit before the decision changes the hash and must be recorded here.
+SHA-256 of `CONTROLLED-VOCABULARY-1.0.0.md` as adopted: `6CCE5281231755BCC164B8E3139EF3AA3171B44DE61360A48DEC38947637D36F`. A later edit requires a new edition under the change policy.
 
 ## Decision
 
-To be completed by the maintainer (AL:2, [charter authority table](../charter.md)):
+Maintainer decision (AL:2, [charter authority table](../charter.md)):
 
-- [ ] Adopt edition 1.0.0 at the hash above, superseding 0.1.0 for new uses.
-- [ ] Confirm the [identifier and change policy](CONTROLLED-VOCABULARY-POLICY.md) text as amended in the same change.
+- [x] Adopt edition 1.0.0 at the hash above, superseding 0.1.0 for new uses.
+- [x] Confirm the [identifier and change policy](CONTROLLED-VOCABULARY-POLICY.md) text as amended in the same change.
 
-Decision date and source: *pending*.
+**Decision date:** 12 December 2026.
+
+**Decision source:** Jesse Ervin, GC maintainer, in the #GovernanceCommons project chat on 12 December 2026: "Yes—please tick both boxes and enter December 12, 2026. I reviewed PR 25 and support adopting edition 1.0.0 and confirming the amended policy. The proposed artifact matches the hash in its revision record." He also stated that the narrowed actor and page citations align with Bovens' article. Earlier the same day he chose to narrow the actor as edition 1.0.0. The boxes above were ticked by Claude Code at his direction; the decision is his.
+
+**Supporting evidence:** The maintainer's review of [PR 25](https://github.com/governancecommons/governance-commons/pull/25), and the full Bovens (2007) article checked for the page citations.
