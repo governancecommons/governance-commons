@@ -1,6 +1,6 @@
 # CGV controlled edition 1.1.0 — adoption record
 
-**Status:** Proposed MINOR change, pending maintainer decision. Nothing in this record is adopted until the decision section below is completed at the exact artifact hash.
+**Status:** Adopted MINOR change by maintainer decision on 12 December 2026 at the exact artifact hash below.
 
 **Basis:** On 12 December 2026 the maintainer approved drafting the next controlled edition: Decision and Actor first, because other definitions depend on them, then the terms the [semantic foundation review](REVIEW-DECISION-2026-12-12.md) recommended accepting with at most minor edits. Edition 1.1.0 builds on [edition 1.0.0](CONTROLLED-VOCABULARY-1.0.0.md), adopted on 12 December 2026 in the [CGV-T-0001 revision record](ACCOUNTABILITY-REVISION-2026-12-12.md).
 
@@ -45,8 +45,8 @@ SHA-256 of `CONTROLLED-VOCABULARY-1.1.0.md` as proposed: `72419F6D179CCBA186AEA0
 
 ## Decision
 
-To be completed by the maintainer (AL:2, [charter authority table](../charter.md)):
+Maintainer decision (AL:2, [charter authority table](../charter.md)), recorded by delegated assistant:
 
-- [ ] Adopt edition 1.1.0 at the hash above, adding `CGV-T-0002` to `CGV-T-0012`.
+- [x] Adopt edition 1.1.0 at the hash above, adding `CGV-T-0002` to `CGV-T-0012`.
 
-Decision date and source: *pending*.
+Decision date and source: 12 December 2026; explicit maintainer adoption in ChatGPT conversation `12.12.26.05-C`, following independent SHA-256 verification of the edition at commit `28a36e8fda447bf2bae8763df506ee20aeb64bf9`.
