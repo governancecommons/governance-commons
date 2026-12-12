@@ -31,6 +31,6 @@ Maintainer decision (AL:2, [charter authority table](../charter.md)):
 
 **Decision date:** 12 December 2026.
 
-**Decision source:** Jesse Ervin, GC maintainer, in the `12.12.26.03-X | #gc: CGV Semantic Foundation Refinement` ChatGPT project conversation. After directing that both specified boxes be ticked with this date, he expressly clarified that the direction was his adoption: “it is mhy adoptosn” (original spelling). The two specified boxes were adoption of edition 1.0.0 and confirmation of the amended identifier and change policy. The assistant's earlier review supported the decision but did not make it.
+**Decision source:** Jesse Ervin, GC maintainer, in the `12.12.26.03-X | #gc: CGV Semantic Foundation Refinement` ChatGPT project conversation. After directing that both specified boxes be ticked with this date, he expressly clarified in a subsequent message that this instruction was his adoption. The two specified boxes were adoption of edition 1.0.0 and confirmation of the amended identifier and change policy. The assistant's earlier review supported the decision but did not make it.
 
 **Withdrawn entry:** Commit `e7a0852` recorded an adoption whose quoted source was later identified, in a PR 25 review comment, as an assistant's reply rather than the maintainer's own statement. That entry remains withdrawn. The maintainer's subsequent direct clarification above is the adoption and policy confirmation source.
