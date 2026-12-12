@@ -1,6 +1,6 @@
 # Common Governance Vocabulary — controlled edition 1.0.0
 
-**Status:** Proposed edition, 12 December 2026. It becomes canonical only when the maintainer records the decision in the [CGV-T-0001 revision record](ACCOUNTABILITY-REVISION-2026-12-12.md). Until then, [edition 0.1.0](CONTROLLED-VOCABULARY-0.1.0.md) governs. This edition contains only the term below. It does not adopt the other entries or relationships in the [semantic foundation candidate 0.2.0](SEMANTIC-FOUNDATION-CANDIDATE-0.2.0.md). The [identifier and change policy](CONTROLLED-VOCABULARY-POLICY.md) governs it.
+**Status:** Edition 1.0.0, prepared 12 December 2026. Its adoption state is recorded only in the [CGV-T-0001 revision record](ACCOUNTABILITY-REVISION-2026-12-12.md), so this text does not change when a decision is made. While that record shows adoption pending, [edition 0.1.0](CONTROLLED-VOCABULARY-0.1.0.md) governs. This edition contains only the term below. It does not adopt the other entries or relationships in the [semantic foundation candidate 0.2.0](SEMANTIC-FOUNDATION-CANDIDATE-0.2.0.md). The [identifier and change policy](CONTROLLED-VOCABULARY-POLICY.md) governs it.
 
 **Change from 0.1.0:** The answerable party is narrowed from "an identified actor" to an identified person or institution, and the source note now cites the full article by page. Narrowing an accepted meaning is a MAJOR change under the policy, so this edition is 1.0.0.
 
