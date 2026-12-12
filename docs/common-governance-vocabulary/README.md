@@ -2,7 +2,7 @@
 
 The [framework draft](CGV-DRAFT-0.1.0.md) and [language landscape](LANGUAGE-LANDSCAPE.md) were approved as a **development baseline** in the [11 December review record](APPROVAL-2026-12-11.md). They do not establish a canonical controlled vocabulary or a formal institutional grammar.
 
-The first [controlled CGV edition, 0.1.0](CONTROLLED-VOCABULARY-0.1.0.md), adopts **CGV-T-0001 Accountability** on the [12 December maintainer decision](ACCOUNTABILITY-ADOPTION-2026-12-12.md). Its [identifier and change policy](CONTROLLED-VOCABULARY-POLICY.md) governs accepted terms. [Edition 1.0.0](CONTROLLED-VOCABULARY-1.0.0.md) supersedes 0.1.0 for new uses: it narrows the accountable actor to a person or institution and cites the full source by page, per the [revision decision](ACCOUNTABILITY-REVISION-2026-12-12.md). All other working terms remain candidates.
+The first [controlled CGV edition, 0.1.0](CONTROLLED-VOCABULARY-0.1.0.md), adopts **CGV-T-0001 Accountability** on the [12 December maintainer decision](ACCOUNTABILITY-ADOPTION-2026-12-12.md). Its [identifier and change policy](CONTROLLED-VOCABULARY-POLICY.md) governs accepted terms. [Edition 1.0.0](CONTROLLED-VOCABULARY-1.0.0.md) supersedes 0.1.0 for new uses: it narrows the accountable actor to a person or institution and cites the full source by page, per the [revision decision](ACCOUNTABILITY-REVISION-2026-12-12.md). A proposed [edition 1.1.0](CONTROLLED-VOCABULARY-1.1.0.md) adds eleven terms, `CGV-T-0002` to `CGV-T-0012`, and awaits the decision in its [adoption record](CONTROLLED-VOCABULARY-1.1.0-ADOPTION.md). All other working terms remain candidates.
 
 Current follow-up work, pending review:
 

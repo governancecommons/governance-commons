@@ -1,0 +1,52 @@
+# CGV controlled edition 1.1.0 — adoption record
+
+**Status:** Proposed MINOR change, pending maintainer decision. Nothing in this record is adopted until the decision section below is completed at the exact artifact hash.
+
+**Basis:** On 12 December 2026 the maintainer approved drafting the next controlled edition: Decision and Actor first, because other definitions depend on them, then the terms the [semantic foundation review](REVIEW-DECISION-2026-12-12.md) recommended accepting with at most minor edits. Edition 1.1.0 builds on [edition 1.0.0](CONTROLLED-VOCABULARY-1.0.0.md), adopted on 12 December 2026 in the [CGV-T-0001 revision record](ACCOUNTABILITY-REVISION-2026-12-12.md).
+
+## Terms added
+
+| ID | Term | Origin | Change from candidate wording |
+| --- | --- | --- | --- |
+| CGV-T-0002 | Decision | Register (E, O); next-batch priority in candidate 0.2.0 | New GC wording; includes the choice not to act. |
+| CGV-T-0003 | Actor | Register (O, P); next-batch priority in candidate 0.2.0 | New GC wording; adds "identified with its kind." |
+| CGV-T-0004 | Decision premise | Pilot; candidate 0.2.0 | None in substance. |
+| CGV-T-0005 | Decision right | Pilot; candidate 0.2.0 | "An actor competent to decide" replaced by "assigned under an identifiable governing source," removing a circular dependency on *competence*. |
+| CGV-T-0006 | Approval | Pilot; candidate 0.2.0 | None in substance. |
+| CGV-T-0007 | Evidence | Pilot; candidate 0.2.0 | None. |
+| CGV-T-0008 | Responsibility | Register (C, P); candidate 0.2.0 | Distinction from causal or moral blame stated in the entry. |
+| CGV-T-0009 | Permission | Register (P); candidate 0.2.0 | "Valid authorization" shortened to "an authorization"; validity is assessed as a separate claim under the 0.2.0 semantic convention. |
+| CGV-T-0010 | Principal | Register (O, S); candidate 0.2.0 | None in substance. |
+| CGV-T-0011 | Claim | Register (E, T); candidate 0.2.0 | None. |
+| CGV-T-0012 | Provenance | Register (E, O); candidate 0.2.0 | None. |
+
+Each entry in the edition states its definition, distinctions, positive and negative example, and source, as the policy requires for a MINOR addition. Identifiers are assigned sequentially from `CGV-T-0002`.
+
+## Dependency review
+
+The policy requires review of existing controlled terms when a word they use becomes controlled.
+
+- **CGV-T-0001 and Actor:** `CGV-T-0001` already limits its answerable party to "an identified person or institution (the actor)." `CGV-T-0003` is broader and includes systems, but it does not widen `CGV-T-0001`, which states its own limit. `CGV-T-0003` says so explicitly. No change to `CGV-T-0001`'s reading.
+- **CGV-T-0001 and Decision:** `CGV-T-0001` covers "a decision, action, or effect." `CGV-T-0002` does not narrow that phrase. No change.
+
+Words still uncontrolled that these definitions rely on, for review when they are adopted: *authority* (0005, 0006), *authorization* and *standing rule* (0009), *action* and *case* (0002, 0005, 0006, 0009), *arrangement* (0008, 0010), *role* (0003), and *forum* (0001). If adopting one of them narrows or changes how an entry above reads, that is a MAJOR change to the entry.
+
+## Not adopted
+
+Every other candidate term and all relationships remain candidates, including the revision group (authority, institutional competence, capability, authorization, delegation, consent, assurance, exception and its subtypes, rule-in-use, adopted-rule) and the deferred `rule` and `norm`.
+
+## Compatibility impact
+
+Additive. `CGV-T-0001` is unchanged. No component contract uses a CGV identifier. Uses citing 1.0.0 remain valid for that edition.
+
+## Proposed artifact
+
+SHA-256 of `CONTROLLED-VOCABULARY-1.1.0.md` as proposed: `D8F45A5EEEAD24E9F6455652F466C967AB9A289D75D9710CDEDF8EC02CBF0CA3`. Any edit before the decision changes the hash and must be recorded here.
+
+## Decision
+
+To be completed by the maintainer (AL:2, [charter authority table](../charter.md)):
+
+- [ ] Adopt edition 1.1.0 at the hash above, adding `CGV-T-0002` to `CGV-T-0012`.
+
+Decision date and source: *pending*.
