@@ -133,7 +133,7 @@ The initial working inventory remains eight pilot terms plus 58 rows here, or **
 | Institutional competence | Does the actor have the applicable power to decide, grant, approve, adopt, or dispose of this case? Separate institutional standing from skill or technical access. | Develop in 0.2.0; source and owner review pending. |
 | Adopted rule | Was a rule established by competent authority and applicable to this case? Separate formal adoption from rule-in-use. | Develop as interim 0.2.0 entry; broader rule/norm boundary deferred. |
 | Capability claim | Who asserted an ability, under what conditions, and what evidence supports actual capability? | Develop distinction in 0.2.0; independent ID undecided. |
-| Accountability forum | Before which party or body must an actor answer, and what powers of question, judgment, and consequence exist? | Next-batch candidate; Bovens is research intake, not GC policy adoption. |
+| Accountability forum | Before which party or body must an actor answer, and what powers of question, judgment, and consequence exist? | Next-batch candidate; the Bovens-based accountability relationship is now canonical as [CGV-T-0001](CONTROLLED-VOCABULARY-0.1.0.md#cgv-t-0001--accountability), but this forum concept has no separate controlled ID. |
 | Authorized state | What continuing allowance results from an authorization act, standing rule, or other source at a given time? | Next-batch candidate; may resolve as a time-scoped attribute of permission. |
 
 Prioritize **Decision** and **Actor** in the next vocabulary tranche, followed by the other undefined endpoints of the 0.2.0 relationship tests. Retain all earlier rows for source-by-source disposition.

@@ -2,6 +2,8 @@
 
 **Status:** Review candidate, 12 December 2026. This revises [candidate 0.1.0](SEMANTIC-FOUNDATION-CANDIDATE-0.1.0.md) under the [D01–D06 review decision](REVIEW-DECISION-2026-12-12.md). Approval of the refinement direction does not adopt these definitions as a controlled vocabulary, create an institutional grammar, or change an independently owned contract. The review keys below are local handles, not stable identifiers.
 
+**Subsequent decision:** [CGV-T-0001 accountability](CONTROLLED-VOCABULARY-0.1.0.md#cgv-t-0001--accountability) was adopted separately as the first canonical term. The candidate wording below remains a historical proposal; the controlled edition governs that term.
+
 ## Scope and evidence boundary
 
 The working inventory is the original eight [pilot concepts](CGV-DRAFT-0.1.0.md) plus 58 [wider candidates](CGV-CANDIDATE-REGISTER.md): **66 concepts**. The five additional intake candidates bring the working queue to **71**, subject to individual disposition; they are not all necessarily independent canonical terms. This document develops the first semantic tranche and does not shrink that queue. The approved [11 December baseline](APPROVAL-2026-12-11.md) remains a development baseline only. The [12 December reconciliation](CGV-FRAMEWORK-RECONCILIATION-2026-12-12.md) is accepted as a dated, scoped assessment, with its component-level claims not independently reverified in this review. Its former statement that commit `9a872f0` was unpushed is stale; `origin/main` was `18ecd07` when this revision began.
