@@ -31,14 +31,23 @@ DEV-ACCORD.04.
 
 ## Reading order
 
+Resolve the relative paths below from the `governance-commons` checkout, not
+from the `C:\dev` portfolio root. `../PROTECTED.md` is the authoritative
+portfolio protection file; when Cowork is given only this checkout and
+`C:\dev\dev-docs\_root`, read the text-identical
+`../dev-docs/_root/PROTECTED.md` onboarding copy instead. The repository's
+`projects.yaml` indexes GC components;
+`../.dcp/projects.yaml` is the active local portfolio registry when
+cross-project pointers are needed.
+
 The current agent-trail for governed project work is:
 
-1. `PROTECTED.md` — files that cannot be touched without explicit instruction
-2. `DEV-CONTROL-PLANE.md` — portfolio boundary doctrine
+1. `../PROTECTED.md` (Cowork: `../dev-docs/_root/PROTECTED.md`) — files that cannot be touched without explicit instruction
+2. `../dev-docs/_root/DEV-CONTROL-PLANE.md` — portfolio boundary doctrine
 3. `docs/REVIEW-GRAMMAR.md` — command vocabulary: normalize, validate, verify, trace, adversarial audit, meta-audit, close-the-loop, de-stale
-4. `governance-commons/passes/dev-accord/DEV-ACCORD.10.md` — Git split authorization
-5. `projects.yaml` — project registry and canonical plan pointers
-6. `dev-docs/_root/contracts/README.md` — Capability Contract package; read when declaring cross-project capabilities.
+4. `passes/dev-accord/DEV-ACCORD.10.md` — Git split authorization
+5. `projects.yaml` — GC component registry; use `../.dcp/projects.yaml` for active portfolio pointers
+6. `../dev-docs/_root/contracts/README.md` — Capability Contract package; read when declaring cross-project capabilities.
 7. The specific project's `DEV-PATH.md` and `DEV-PLAN.md`
 
 DEV-ACCORD.02 and DEV-ACCORD.06 remain historical references for existing
@@ -46,7 +55,7 @@ records. Their PASS/RUN and PLAY methods are not required for new work under
 the 2026-12-08 DEV-ACCORD.00 amendment.
 
 **Read when coordinating with other agents:**
-`governance-commons/agent-matrix/agent-matrix.yaml` — agent roles, capabilities, routing, trust levels. Only needed when more than one agent is working on the same project in the same session.
+`agent-matrix/agent-matrix.yaml` — agent roles, capabilities, routing, trust levels. Only needed when more than one agent is working on the same project in the same session.
 
 ### Bootstrap router
 
@@ -62,7 +71,7 @@ escalates, read the additional authority before editing further.
 | Cross-project or normative work | Current reading order, relevant authority, project `DEV-PATH.md` and `DEV-PLAN.md` | Nothing material; escalate if authority is unclear |
 | Client/repo cleanup with no GC standard change | `PROTECTED.md`, `DEV-CONTROL-PLANE.md`, relevant local instructions | Full GC taxonomy unless the cleanup touches DEV-DOCS, release truth, or protected files |
 | Multi-agent or cross-repo work | Full reading order plus `agent-matrix.yaml` | None |
-| Naming/declaring what a project provides, consumes, or prohibits for another project | `dev-docs/_root/contracts/README.md` (Capability Contract package) | Full reading order unless the change also touches governance authority |
+| Naming/declaring what a project provides, consumes, or prohibits for another project | `../dev-docs/_root/contracts/README.md` (Capability Contract package) | Full reading order unless the change also touches governance authority |
 
 The router does not override `PROTECTED.md` or DEV-ACCORD.10 git split
 authorization. A direct edit to a GC standard still requires its competent
@@ -84,12 +93,12 @@ Expanded to the full reading sequence:
 | --- | --- | --- |
 | Entry | `AGENTS.md` / `CLAUDE.md` | Runtime bootstrap; routes to DEV-ACCORD.03 and nowhere else |
 | Protocol | `DEV-ACCORD.03` (this file) | Reading order, portfolio rules, ecosystem map |
-| Rules | `PROTECTED.md` | Files that cannot be touched; append-only constraints |
-| Doctrine | `DEV-CONTROL-PLANE.md` | Portfolio boundary doctrine: what belongs where |
+| Rules | `../PROTECTED.md` | Files that cannot be touched; append-only constraints |
+| Doctrine | `../dev-docs/_root/DEV-CONTROL-PLANE.md` | Portfolio boundary doctrine: what belongs where |
 | Vocabulary | `docs/REVIEW-GRAMMAR.md` | Working command language for the session |
-| Git split rule | `DEV-ACCORD.10.md` | Current-branch publish default; branches/PR chains/worktrees/forks require human authorization |
-| Registry | `projects.yaml` | Project index and canonical plan pointers |
-| Capability vocabulary | `dev-docs/_root/contracts/README.md` | Shared cross-project capability grammar; read before naming/declaring what a project can do for another |
+| Git split rule | `passes/dev-accord/DEV-ACCORD.10.md` | Current-branch publish default; branches/PR chains/worktrees/forks require human authorization |
+| Registry | `projects.yaml`; `../.dcp/projects.yaml` | GC component index; active portfolio pointers |
+| Capability vocabulary | `../dev-docs/_root/contracts/README.md` | Shared cross-project capability grammar; read before naming/declaring what a project can do for another |
 | Local context | `DEV-PATH.md` + `DEV-PLAN.md` | Project-specific decisions, current phase, active work |
 
 **Properties:**
@@ -140,7 +149,7 @@ under `## QUEUED IDEAS`.
 approval first.
 
 **Ask before touching** any file marked AL:1 beyond the permitted operations
-in `PROTECTED.md`.
+in `../PROTECTED.md`.
 
 ---
 
@@ -148,7 +157,7 @@ in `PROTECTED.md`.
 
 `C:\dev` is a portfolio control plane — not a monorepo or single project.
 Each subdirectory is an independent project with its own planning docs. See
-`DEV-CONTROL-PLANE.md` for the boundary doctrine.
+`../dev-docs/_root/DEV-CONTROL-PLANE.md` for the boundary doctrine.
 
 ---
 
