@@ -649,4 +649,21 @@ committed state before staging, rather than adding the whole file.
 
 ---
 
+## GC-PASS-0029.00 — 2026-06-20 (re-indexed 2026-12-13)
+
+**pass_id**: GC-PASS-0029.00
+**timestamp**: 2026-06-20T00:00:00Z
+**change_type**: build
+**authority_level**: AL:2
+**status**: ACCEPTED
+**affected_surfaces**: governance-commons (all adopters), eco (first organizational adopter), registry/clusters.yaml, passes/canon/CANON.00.md
+
+**what**: CANON cluster established. CANON.00 accepted as the founding record of the Canonical PASS Identifier Standard. Declares the canonical ID format (NAMESPACE:NNNN), alias model (named cluster IDs are ergonomic aliases, never stable citation targets), immutability rule (IDs never move or are reused — mistakes corrected by supersession), layer band grammar (per-namespace declaration; ECO: reference grammar: 0000s authority, 1000s operational, 2000s domain, 3000s platform, 4000s data/interop, 9000s reserved), registry minimum model (id, alias, legacy_ids, title, layer, cluster, parent, status, timestamp, path, supersedes, superseded_by, depends_on), external adopter model (self-declared prefix, no GC registration required), and 8 cluster invariants (CANON-CI-1 through CANON-CI-8). CANON cluster registered in registry/clusters.yaml. Four-PASS cluster structure declared: CANON.00 (header), CANON.01 (ID governance), CANON.02 (registry governance), CANON.03 (eco migration). Bootstrap condition acknowledged: CANON.00 has no canonical ID until CANON.03 assigns it.
+**why**: Two compounding failures required a governing standard: (1) unauthorized agent drift — the named-cluster-only rule in eco's PASS-INDEX was written without a governing decision or founder sign-off; (2) portability gap — named cluster identifiers (ACES.01, OG.02) are opaque outside eco, making PASS records non-portable for external GC adopters. Neither failure could be resolved by a passchangelog entry alone.
+**new_constraints**: All future PASS identifier assignments must follow CANON-CI-8 (migration is governed — no casual number assignment outside a migration PASS). The registry is a governed artifact per CANON-CI-5. No canonical IDs may be assigned until CANON.01 and CANON.02 are accepted and CANON.03 executes migration.
+
+**reindex**: Re-indexed 2026-12-13 by maintainer direction (jj-ervin). This decision was first recorded under row number `GC-PASS-0006.00`, which was also assigned to the PASS-6 opening entry (2026-06-16) and recorded as a collision in `GC-PASS-0019.00`. The CANON founding entry was the later of the two assignments (committed 2026-06-20 in `30af70f`; the PASS-6 row dates from `0a0e561`, 2026-06-16), so it takes this new row number and `GC-PASS-0006.00` now refers only to the PASS-6 opening. The decision, its date, authority level and content are unchanged and are not re-decided here; the text above is copied verbatim from the original row, which stays in place unedited under its old heading per `GC-PASS-0019.00` constraint (1). Cite this decision as `GC-PASS-0029.00`.
+
+---
+
 <!-- New entries go above this line, newest first -->

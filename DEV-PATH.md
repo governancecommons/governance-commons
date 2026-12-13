@@ -863,3 +863,24 @@ The earlier PRODUCT CONTEXT, two-layer product stack, commercial product tracks,
 The existing GC-STR-001A–P strategic work remains the basis for development of the four pillars, Authority–Responsibility–Accountability as peer principles of Responsible Governance, common governance vocabulary and institutional grammar, Ostrom and Simon foundations, polycentric institutional architecture, normative/operational/assurance domains, standards engagement, and public education. Research and candidate proposals must not be confused with normative adoption, implementation or validated conformance.
 
 GC work proceeds through existing planning records and proportionate engineering and research practices; mandatory PASS/RUN and PLAY bookkeeping remain retired. Historical phases, decisions, evidence and independently versioned artifacts remain intact. No replacement roadmap, software initiative, release declaration or normative adoption is created by this amendment.
+
+## 2026-12-13 — CANON founding decision re-indexed; cluster registry ONS version corrected
+
+The maintainer directed that the duplicate `passchangelog.md` row number
+`GC-PASS-0006.00` be resolved by giving the later of its two decisions its own
+row number. The CANON cluster founding decision (2026-06-20, AL:2, commit
+`30af70f`) was assigned after the PASS-6 opening (2026-06-16, commit `0a0e561`),
+so it is re-indexed as `GC-PASS-0029.00`. `GC-PASS-0006.00` now refers only to
+the PASS-6 opening. The new row copies the original decision text verbatim and
+adds a re-index note; the original row keeps its old heading unedited, as
+`GC-PASS-0019.00` constraint (1) requires. `registry/clusters.yaml` (CANON
+`registry_record`) and the `CANON.00.md` outputs list now point to the new row.
+The `GC-PASS-0013.00` collision is unchanged.
+
+The same change corrects `registry/clusters.yaml` `meta.ons_version` from
+`1.3.0` to `1.4.0`. The registry cites `ons.yaml § cluster_registration_protocol`,
+which was added after the ONS `v1.3.0` tag and is part of ONS 1.4.0 (stable,
+`jj-ervin/ons` `574d4476`), the version the GC SDK is aligned to (see the
+2026-12-06 GC-SEP-003 record in `DEV-PLAN.md`). ONS `main` now declares 1.5.0
+with `status: draft`; that draft is not claimed here. The protocol text is
+identical in 1.4.0 and the 1.5.0 draft.
