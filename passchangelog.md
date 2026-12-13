@@ -651,6 +651,8 @@ committed state before staging, rather than adding the whole file.
 
 ## GC-PASS-0029.00 — 2026-06-20 (re-indexed 2026-12-13)
 
+> **Correction (2026-12-13):** The CANON cluster founding decision below also appears earlier in this log as `## GC-PASS-0006.00 — 2026-06-20`. That historical heading is kept unchanged under `GC-PASS-0019.00` constraint (1). The CANON decision is now `GC-PASS-0029.00`. `GC-PASS-0006.00` refers only to the PASS-6 opening (`## GC-PASS-0006.00 — 2026-06-16`).
+
 **pass_id**: GC-PASS-0029.00
 **timestamp**: 2026-06-20T00:00:00Z
 **change_type**: build
