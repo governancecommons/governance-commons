@@ -67,7 +67,9 @@ Additive. `CGV-T-0001` to `CGV-T-0024` are unchanged. No component contract uses
 
 ## Proposed artifact
 
-SHA-256 of `CONTROLLED-VOCABULARY-1.3.0.md` as proposed: `D971A1B02DDD882498B773651701369782866CA0697F21C01641075AEC84319F`. The hash is computed over the file as committed, with LF line endings. Any edit before the decision changes the hash and must be recorded here.
+SHA-256 of `CONTROLLED-VOCABULARY-1.3.0.md` as proposed: `CFB40C5A97E87595315307CF2C2A9E36653D66B8971E3B5AFDCD63B049F0A65F`. The hash is computed over the file as committed, with LF line endings. Any edit before the decision changes the hash and must be recorded here.
+
+**Revisions before decision:** The first proposed text, at commit `d4e9cc4`, had hash `D971A1B02DDD882498B773651701369782866CA0697F21C01641075AEC84319F`. Commit `8cb1965` replaced secondary page citations to Crawford and Ostrom (1995) with direct citations after the article was read in full, in the source notes of `CGV-T-0025` and `CGV-T-0027` to `CGV-T-0029`. No definition changed. The hash above reflects that revision.
 
 ## Decision
 
