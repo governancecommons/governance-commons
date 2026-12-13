@@ -398,6 +398,8 @@ the rules are fully specified in CANON.01–03.
   registry model, and cluster invariants (CANON-CI-1 through CANON-CI-8) declared
 - CANON cluster entry added to registry/clusters.yaml
 - GC-PASS-0006.00 entry added to passchangelog.md
+  (re-indexed 2026-12-13 as GC-PASS-0029.00; the row number GC-PASS-0006.00 was also
+  used by the PASS-6 opening entry of 2026-06-16)
 
 [DELTA SUMMARY]
 - Declared CANON cluster: canonical PASS identifier standard for Governance Commons
